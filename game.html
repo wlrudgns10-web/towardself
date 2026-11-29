@@ -239,7 +239,7 @@ function gameOver(o){
   const sub=rec?(prev?`🔥 신기록! (전 기록 ${prev}명) 이제 친구들 차례예요`:`최고 기록 ${best}명`):(best-dodged<=3&&best>0?`최고 기록 ${best}명까지 ${best-dodged}명! 아깝다, 한 판 더?`:`최고 기록 ${best}명… 여기서 포기?`);
   $('ovLine').innerHTML=line+`<br><small>${sub}</small>`;
   paintPic('picOver','dizzy'); if(window.gtag)gtag('event','game_over',{score:dodged});
-  requestAnimationFrame(loop);
+  kick();
   setTimeout(()=>$('over').classList.remove('hide'),700);
 }
 
@@ -397,12 +397,19 @@ function draw(){
   g.restore();
   if(flash>0){g.fillStyle=`rgba(255,255,255,${flash})`; g.fillRect(0,0,W,H); flash=Math.max(0,flash-0.07)}
 }
-function loop(){
-  if(state==='play') update();
+// 폰 화면이 1초에 60번이든 120번이든 게임은 항상 1초에 60걸음씩 움직여요
+let looping=false, lastT=0, acc=0;
+const STEP=1000/60;
+function kick(){ if(!looping){ looping=true; lastT=0; acc=STEP; requestAnimationFrame(loop) } }
+function loop(t){
+  if(!lastT) lastT=t;
+  acc+=Math.min(100,t-lastT); lastT=t;
+  let n=0;
+  while(acc>=STEP && n<6){ if(state==='play') update(); else if(shake>0) shake=Math.max(0,shake-1); acc-=STEP; n++ }
   draw();
-  if(state==='play'||flash>0||shake>0){ if(state!=='play'){shake=Math.max(0,shake-1)} requestAnimationFrame(loop) }
+  if(state==='play'||flash>0||shake>0) requestAnimationFrame(loop); else { looping=false; acc=0 }
 }
-function start(){if(window.gtag)gtag('event','game_start');reset();state='play';$('start').classList.add('hide');$('over').classList.add('hide');requestAnimationFrame(loop)}
+function start(){if(window.gtag)gtag('event','game_start');reset();state='play';$('start').classList.add('hide');$('over').classList.add('hide');kick()}
 
 $('go').onclick=e=>{e.stopPropagation();start()};
 $('again').onclick=e=>{e.stopPropagation();start()};
