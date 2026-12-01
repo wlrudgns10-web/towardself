@@ -101,7 +101,7 @@ details p{line-height:1.6}
 const $=s=>document.querySelector(s);
 const REPO='wlrudgns10-web/towardself';
 // 입력 화면 버전: 고칠 때마다 숫자를 올려요. 저장할 때 더 새 버전이 있으면 새로고침하라고 알려 줘요
-const WRITE_VER='2026-12-01a';
+const WRITE_VER='2026-12-01b';
 const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 const ALL=[...PAPERS.daily,...PAPERS.econ];
 let S=null;
@@ -318,9 +318,7 @@ $('#save').onclick=async()=>{
     store('draft1:'+d);
     m.textContent='카톡 미리보기 이미지 만드는 중...';
     try{ await putBin(`d/${d}.png`, await makeCard(d,story,[...idx.dates].sort().indexOf(d)+1), `1면 이미지 ${d}`) }catch(e){ console.warn('card',e) }
-    try{ await putFile(`d/${d}.html`, sharePage(d,story), `1면 공유 ${d}`) }catch(e){ console.warn('share page',e) }
-    // 가장 최근 날짜를 올릴 때만 첫 화면 공유 정보를 바꿔요
-    // 첫 화면 미리보기는 GitHub가 자동으로 맞춰요 (.github/workflows/homeog.yml)
+    // 날짜별 정식 페이지(d/날짜.html)와 첫 화면은 GitHub가 자동으로 만들어요 (.github/workflows/pages.yml)
     m.className='msg ok'; m.textContent = LOCAL ? '저장했어요. 미리보기를 눌러 보세요.' : '올렸어요! 1~2분 뒤 사이트에 보여요.';
   }catch(e){ const c=e.message; err(/401/.test(c)?'저장 실패: 토큰이 틀렸거나 만료됐어요. 토큰을 다시 넣어 주세요.':/40[34]/.test(c)?'저장 실패: 토큰 권한이 부족해요. towardself 선택과 Contents: Read and write를 확인해 주세요.':'저장 실패 ('+c+'). 인터넷 연결을 확인하고 다시 눌러 주세요.') }
   $('#save').disabled=false;

@@ -229,7 +229,7 @@ function render(){
     $('#shareRow').hidden=false; if(!PREVIEW) checkShare(cur);
     document.title=`${f.short} 신문 1면: ${story.title} · 오늘의 1면`;
   }
-  const _al=dates.slice(0,30); $('#arch').innerHTML=_al.map((d,i)=>`<li${i>=2?' class="more"':''}><a href="?d=${d}" data-d="${d}" class="${d===cur?'on':''}"><span>${fmt(d).dot} ${fmt(d).wd}</span>${esc(titles[d]||'')}</a></li>`).join('');
+  const _al=dates.slice(0,30); $('#arch').innerHTML=_al.map((d,i)=>`<li${i>=2?' class="more"':''}><a href="/d/${d}" data-d="${d}" class="${d===cur?'on':''}"><span>${fmt(d).dot} ${fmt(d).wd}</span>${esc(titles[d]||'')}</a></li>`).join('');
   archBtn(_al.length);
 }
 
