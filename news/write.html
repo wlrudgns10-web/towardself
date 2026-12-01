@@ -101,7 +101,7 @@ details p{line-height:1.6}
 const $=s=>document.querySelector(s);
 const REPO='wlrudgns10-web/towardself';
 // 입력 화면 버전: 고칠 때마다 숫자를 올려요. 저장할 때 더 새 버전이 있으면 새로고침하라고 알려 줘요
-const WRITE_VER='2026-12-01b';
+const WRITE_VER='2026-12-01c';
 const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 const ALL=[...PAPERS.daily,...PAPERS.econ];
 let S=null;
@@ -110,7 +110,7 @@ function store(k,v){try{ v===undefined?localStorage.removeItem(k):localStorage.s
 function read(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function todayKST(){return new Date(Date.now()+9*3600e3).toISOString().slice(0,10)}
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function blank(){return {title:'',summary:'',links:['','',''],papers:[],explain:[{q:'',a:''},{q:'',a:''},{q:'',a:''}]}}
+function blank(){return {title:'',summary:'',links:['','',''],papers:[],explain:[{q:'',a:''},{q:'',a:''}]}}
 function norm(s){ const o={...blank(),...s}; o.links=(s.links||(s.link?[s.link]:[])).filter(Boolean); while(o.links.length<3) o.links.push(''); delete o.link; if(!o.explain||!o.explain.length) o.explain=[{q:'',a:''}]; return o }
 function drawLinks(){
   $('#linkList').innerHTML=S.links.map((u,i)=>`<div style="display:flex;gap:6px;margin-bottom:6px"><input type="url" data-li="${i}" value="${esc(u)}" placeholder="https:// (링크 ${i+1})">${S.links.length>1?`<button class="del" data-ldel="${i}" aria-label="링크 ${i+1} 삭제">✕</button>`:''}</div>`).join('');
