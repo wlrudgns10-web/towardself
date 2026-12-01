@@ -3,7 +3,7 @@ name: 날짜별 1면 페이지 만들기
 on:
   push:
     branches: [main]
-    paths: ['news/data/**', 'd/*.png', 'd/*.html', 'news/papers.js']
+    paths: ['news/data/**', 'd/*.png', 'd/*.html', 'news/papers.js', '.github/scripts/build-pages.mjs']
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add d index.html sitemap.xml
+          git add d index.html sitemap.xml about.html contact.html privacy.html
           if git diff --cached --quiet; then echo "올릴 것 없음"; exit 0; fi
           git commit -q -m "날짜별 1면 페이지 자동 만들기"
           for i in 1 2 3; do

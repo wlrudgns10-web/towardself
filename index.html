@@ -193,7 +193,6 @@ footer nav{display:flex;gap:12px;justify-content:center;margin-top:6px}
   요약은 운영자가 신문 1면을 직접 보고 쓴 것이에요. 제목은 그날 아침 신문 기준이며, 이후 새 소식은 관련 기사에 담아요. 기사 원문과 저작권은 각 언론사에 있어요.<br>
   기준 신문: 스크랩마스터 중앙일간지 9곳 · 중앙경제지 9곳
   <nav><a href="/about.html">소개</a><a href="/contact.html">문의</a><a href="/privacy.html">개인정보처리방침</a></nav>
-  <div class="extra"><a href="/game.html">미니게임</a> · <a href="/test.html">속닥이 테스트</a></div>
 </footer>
 </div>
 <div class="toast" id="toast"></div>
@@ -235,7 +234,8 @@ function render(){
       </div>
       ${links(story).length?`<section class="side rel"><h2 class="sec">📰 관련 기사</h2><p class="relnote">제목은 아침 신문 기준이에요. 그 뒤 새 소식은 여기에 담아요.</p><div class="cards">${links(story).slice(0,4).map(u=>{const c=(story.cards||[]).find(c=>c.url===u)||{}; const src=host(u);
           return `<a class="card" href="${esc(u)}" target="_blank" rel="noopener nofollow">${c.image&&/^https:\/\//.test(c.image)?`<img src="${esc(c.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:'<span class="noimg">📰</span>'}<span class="ct">${esc(c.title||src+' 기사 보기')}</span><span class="cs">${esc(src)} →</span></a>`}).join('')}</div></section>`:''}
-      </div>`;
+      </div>
+      ${qa.length?`<section class="qas">${qa.map(x=>`<div class="qa">${x.q?`<h3>${esc(x.q)}</h3>`:''}<p>${esc(x.a)}</p></div>`).join('')}</section>`:''}`;
     $('#shareRow').hidden=false; if(!PREVIEW) checkShare(cur);
     document.title=`${f.short} 신문 1면: ${story.title} · 오늘의 1면`;
   }

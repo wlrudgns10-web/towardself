@@ -167,6 +167,101 @@ ${FOOTER}
 `;
 }
 
+// ---- 소개·문의·개인정보처리방침 ----
+function infoPage(slug, title, desc, body) {
+  return `<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)} · 오늘의 1면</title>
+<meta name="description" content="${esc(desc)}">
+<link rel="canonical" href="${SITE}/${slug}">
+<meta property="og:type" content="website"><meta property="og:site_name" content="오늘의 1면">
+<meta property="og:title" content="${esc(title)} · 오늘의 1면">
+<meta property="og:url" content="${SITE}/${slug}">
+<meta property="og:image" content="${SITE}/img/og-news.jpg?v=1">
+${HEAD_COMMON}
+<style>
+.doc{font-size:.97rem;line-height:1.85;word-break:keep-all;padding-bottom:10px}
+.doc h1{font-family:var(--gothic);font-size:1.7rem;font-weight:900;margin:28px 0 16px;letter-spacing:-.02em}
+.doc h2{font-family:var(--gothic);font-size:1.08rem;font-weight:900;margin:26px 0 8px}
+.doc p,.doc li{margin:0 0 10px}
+.doc ul{padding-left:20px;margin:0 0 10px}
+.doc table{width:100%;border-collapse:collapse;font-size:.86rem;margin:6px 0 12px}
+.doc th,.doc td{border:1px solid var(--line);padding:7px 8px;text-align:left;vertical-align:top}
+.doc th{background:var(--soft);font-family:var(--gothic)}
+.doc .mail{font-family:var(--gothic);font-weight:700;font-size:1.1rem}
+.doc small{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+${HEADER}
+<main class="doc">
+${body}
+<a class="gohome" href="/">오늘의 1면 보러 가기 →</a>
+</main>
+${FOOTER}
+</div>
+</body>
+</html>
+`;
+}
+const MAIL = 'wlrudgns10@naver.com';
+const ABOUT = `<h1>오늘의 1면 소개</h1>
+<p><b>오늘의 1면</b>은 매일 아침 주요 신문 18곳의 1면을 비교해, <b>가장 많은 신문이 1면에 올린 뉴스 하나</b>를 골라 쉽게 정리해 드리는 곳이에요.</p>
+<h2>왜 1면인가요</h2>
+<p>신문 1면은 그날 편집국이 "가장 중요하다"고 판단한 뉴스예요. 성향이 다른 여러 신문이 같은 뉴스를 동시에 1면에 올렸다면, 그건 오늘 꼭 알아야 할 뉴스일 가능성이 커요. 바쁜 아침, 이 하나만 챙겨도 대화에서 뒤처지지 않도록 돕는 게 목표예요.</p>
+<h2>어떤 신문을 보나요</h2>
+<ul>
+<li><b>종합일간지 9곳</b>: ${PAPERS.daily.join(', ')}</li>
+<li><b>경제지 9곳</b>: ${PAPERS.econ.join(', ')}</li>
+</ul>
+<p>기준은 스크랩마스터의 중앙일간지·중앙경제지 분류를 따랐어요.</p>
+<h2>어떻게 만드나요</h2>
+<ul>
+<li>매일 아침 운영자가 18곳의 1면을 직접 보고, 가장 많은 곳에 실린 뉴스를 골라요.</li>
+<li>어느 신문이 그 뉴스를 1면에 실었는지 한눈에 보여 드리고, 관련 기사 원문으로 바로 갈 수 있게 연결해요.</li>
+<li>요약은 운영자가 직접 써요. '쉽게 풀기' 해설은 AI 도구의 도움을 받아 초안을 만들고 운영자가 확인해서 올려요.</li>
+<li>지난 1면은 <a href="/d/">날짜별 모아보기</a>에서 볼 수 있어요.</li>
+</ul>
+<h2>저작권</h2>
+<p>기사 원문과 사진의 저작권은 각 언론사에 있어요. 오늘의 1면은 원문을 옮기지 않고, 짧은 요약과 해설만 쓰며 원문 링크로 안내해요.</p>
+<h2>문의</h2>
+<p>의견이나 오류 제보는 <a href="/contact.html">문의 페이지</a>로 보내 주세요.</p>`;
+const CONTACT = `<h1>문의하기</h1>
+<p>요약이나 해설의 오류 제보, 사이트에 대한 의견, 제휴 문의는 아래 이메일로 보내 주세요. 확인하는 대로 답장 드릴게요.</p>
+<p class="mail"><a href="mailto:${MAIL}">${MAIL}</a></p>
+<p><small>보내 주신 이메일 주소와 내용은 답변에만 사용하고, 답변 후 1년 동안 보관한 뒤 삭제해요. 자세한 내용은 <a href="/privacy.html">개인정보처리방침</a>을 참고해 주세요.</small></p>`;
+const PRIVACY = `<h1>개인정보처리방침</h1>
+<p>오늘의 1면(이하 '사이트')은 이용자의 개인정보를 소중히 여기며, 「개인정보 보호법」 등 관련 법령을 지킵니다.</p>
+<h2>1. 수집하는 정보와 이용 목적</h2>
+<table><tr><th>구분</th><th>수집 항목</th><th>이용 목적</th><th>보유 기간</th></tr>
+<tr><td>이메일 문의</td><td>보낸 사람의 이메일 주소, 이름(적은 경우), 문의 내용</td><td>문의 확인 및 답변</td><td>답변 완료 후 1년</td></tr>
+<tr><td>자동 수집</td><td>접속 IP, 브라우저 정보, 접속 시간 등 서버 접속 기록</td><td>서비스 운영, 보안, 오류 확인</td><td>호스팅 업체의 보관 정책에 따름</td></tr>
+<tr><td>방문 통계</td><td>방문한 페이지, 유입 경로, 기기·브라우저 종류, 대략적인 지역 등 (Google Analytics, 이름 등 개인을 알아볼 수 있는 정보는 수집하지 않음)</td><td>방문자 수 파악, 사이트 개선</td><td>최대 14개월</td></tr></table>
+<p>사이트는 회원가입을 받지 않으며, 위 항목 외의 개인정보를 수집하지 않습니다.</p>
+<h2>2. 처리 위탁</h2>
+<ul><li>GitHub, Inc. (미국): 웹사이트 호스팅 (GitHub Pages)</li>
+<li>Google LLC (미국): 웹 글꼴 제공(Google Fonts), 방문 통계(Google Analytics), 광고 제공(Google AdSense)</li></ul>
+<p>위 업체들은 해외에 서버를 두고 있어, 이용 과정에서 정보가 국외로 이전될 수 있습니다.</p>
+<h2>3. 쿠키와 광고</h2>
+<p>사이트는 방문 통계를 위해 Google Analytics를, 광고를 보여 주기 위해 Google AdSense를 사용하며, 이 과정에서 Google의 쿠키가 저장될 수 있습니다. 이에 따라 Google을 포함한 제3자 광고 업체가 쿠키를 사용해 이용자의 이전 방문 기록을 바탕으로 광고를 보여 줄 수 있습니다.</p>
+<ul><li>Google의 광고 쿠키 사용 방식: <a href="https://policies.google.com/technologies/ads" rel="noopener" target="_blank">policies.google.com/technologies/ads</a></li>
+<li>맞춤 광고는 <a href="https://adssettings.google.com" rel="noopener" target="_blank">Google 광고 설정</a>에서 끌 수 있습니다.</li>
+<li>방문 통계 수집은 <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener" target="_blank">Google 애널리틱스 차단 브라우저 부가기능</a>으로 거부할 수 있습니다.</li>
+<li>브라우저 설정에서 쿠키 저장을 거부할 수 있습니다. 쿠키를 거부해도 사이트 이용에는 문제가 없습니다.</li></ul>
+<h2>4. 이용자의 권리</h2>
+<p>이용자는 이메일로 보낸 자신의 개인정보를 열람하거나, 고치거나, 삭제해 달라고 요청할 수 있습니다. <a href="/contact.html">문의 페이지</a>로 요청해 주시면 지체 없이 처리하겠습니다.</p>
+<h2>5. 아동의 개인정보</h2>
+<p>사이트는 만 14세 미만 아동의 개인정보를 알면서 수집하지 않습니다.</p>
+<h2>6. 개인정보 보호 책임자</h2>
+<p>개인정보 관련 문의는 <a href="mailto:${MAIL}">${MAIL}</a>로 보내 주세요.</p>
+<h2>7. 변경 안내</h2>
+<p>이 방침이 바뀌는 경우 이 페이지를 통해 알려 드립니다.</p>
+<p>시행일: 2026년 12월 1일</p>`;
+
 // ---- 쓰기 (바뀐 파일만) ----
 let changed = 0;
 function write(f, text) { if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') === text) return; fs.writeFileSync(f, text); changed++; console.log('  바뀜', f); }
@@ -174,6 +269,9 @@ function write(f, text) { if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') ===
 fs.mkdirSync('d', { recursive: true });
 for (const d of days) write(`d/${d}.html`, dayPage(d));
 write('d/index.html', archivePage());
+write('about.html', infoPage('about.html', '소개', '오늘의 1면은 매일 아침 신문 18곳 1면을 비교해 가장 많이 실린 뉴스 하나를 쉽게 정리해 드려요.', ABOUT));
+write('contact.html', infoPage('contact.html', '문의', '오늘의 1면에 의견이나 오류 제보를 보내 주세요.', CONTACT));
+write('privacy.html', infoPage('privacy.html', '개인정보처리방침', '오늘의 1면 개인정보처리방침', PRIVACY));
 
 // sitemap.xml: 날짜별 페이지 넣기
 let sm = fs.readFileSync('sitemap.xml', 'utf8');
