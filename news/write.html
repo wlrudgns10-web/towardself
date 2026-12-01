@@ -100,6 +100,8 @@ details p{line-height:1.6}
 <script>
 const $=s=>document.querySelector(s);
 const REPO='wlrudgns10-web/towardself';
+// 입력 화면 버전: 고칠 때마다 숫자를 올려요. 저장할 때 더 새 버전이 있으면 새로고침하라고 알려 줘요
+const WRITE_VER='2026-12-01a';
 const LOCAL = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
 const ALL=[...PAPERS.daily,...PAPERS.econ];
 let S=null;
@@ -294,6 +296,9 @@ $('#save').onclick=async()=>{
   const story={title:S.title.trim(),summary:S.summary.trim(),links:S.links.map(u=>u.trim()).filter(Boolean),papers:ALL.filter(p=>S.papers.includes(p)),
     explain:S.explain.map(x=>({q:x.q.trim(),a:x.a.trim()})).filter(x=>x.a)};
   const err=(t,el)=>{m.className='msg err';m.textContent=t; if(el){ el.scrollIntoView({behavior:'smooth',block:'center'}); if(el.focus) el.focus({preventScroll:true}) } };
+  // 오래 열어 둔 옛날 입력 화면이면, 쓴 내용은 그대로 두고 새 버전으로 새로고침해요
+  if(!LOCAL){ try{ const t=await (await fetch('/news/write.html?nc='+Date.now(),{cache:'no-store'})).text(); const v=(t.match(/const WRITE_VER='([^']+)'/)||[])[1];
+    if(v&&v!==WRITE_VER){ saveDraft(); alert('입력 화면이 새 버전으로 바뀌었어요. 쓴 내용은 그대로 남아 있으니, 새로고침 후 다시 저장을 눌러 주세요.'); location.reload(); return } }catch(e){} }
   if(!story.title) return err('제목을 써 주세요.',$('#title'));
   if(!story.papers.length) return err('1면에 실은 신문을 하나 이상 골라 주세요.',$('#chipsD'));
   const bi=S.links.findIndex(u=>u.trim()&&!/^https?:\/\/\S+$/.test(u.trim()));
@@ -315,7 +320,7 @@ $('#save').onclick=async()=>{
     try{ await putBin(`d/${d}.png`, await makeCard(d,story,[...idx.dates].sort().indexOf(d)+1), `1면 이미지 ${d}`) }catch(e){ console.warn('card',e) }
     try{ await putFile(`d/${d}.html`, sharePage(d,story), `1면 공유 ${d}`) }catch(e){ console.warn('share page',e) }
     // 가장 최근 날짜를 올릴 때만 첫 화면 공유 정보를 바꿔요
-    if(d===[...idx.dates].sort().pop()){ try{ await homeOg(d,story) }catch(e){ console.warn('home og',e) } }
+    // 첫 화면 미리보기는 GitHub가 자동으로 맞춰요 (.github/workflows/homeog.yml)
     m.className='msg ok'; m.textContent = LOCAL ? '저장했어요. 미리보기를 눌러 보세요.' : '올렸어요! 1~2분 뒤 사이트에 보여요.';
   }catch(e){ const c=e.message; err(/401/.test(c)?'저장 실패: 토큰이 틀렸거나 만료됐어요. 토큰을 다시 넣어 주세요.':/40[34]/.test(c)?'저장 실패: 토큰 권한이 부족해요. towardself 선택과 Contents: Read and write를 확인해 주세요.':'저장 실패 ('+c+'). 인터넷 연결을 확인하고 다시 눌러 주세요.') }
   $('#save').disabled=false;
