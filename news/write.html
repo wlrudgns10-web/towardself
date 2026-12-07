@@ -123,7 +123,7 @@ function draw(){
   $('#chipsE').innerHTML=PAPERS.econ.map(p=>`<button type="button" data-p="${p}" aria-pressed="${S.papers.includes(p)}">${SHORT[p]}</button>`).join('');
   drawPc(); drawQa();
 }
-function drawPc(){ $('#pc').textContent=`18곳 중 ${S.papers.length}곳 선택`; }
+function drawPc(){ $('#pc').textContent=`17곳 중 ${S.papers.length}곳 선택`; }
 function drawQa(){
   $('#qaList').innerHTML=S.explain.map((x,i)=>`
   <div class="qa" data-i="${i}">
@@ -244,16 +244,16 @@ async function makeCard(d,story,no){
   const n=story.papers.length, dn=story.papers.filter(p=>PAPERS.daily.includes(p)).length, en=n-dn;
   x.fillStyle='#E3E3E3'; x.fillRect(60,520,W-120,1);
   x.font=`900 46px ${G}`; x.fillStyle='#111111'; x.fillText(String(n),60,588); let bx=60+x.measureText(String(n)).width+6;
-  x.font=`700 24px ${G}`; x.fillStyle='#666666'; x.fillText('/18곳 신문 1면',bx,588); bx+=x.measureText('/18곳 신문 1면').width+26;
+  x.font=`700 24px ${G}`; x.fillStyle='#666666'; x.fillText('/17곳 신문 1면',bx,588); bx+=x.measureText('/17곳 신문 1면').width+26;
   x.font=`700 24px ${G}`; const site='1myeon.kr', ex=W-60-x.measureText(site).width; x.fillStyle='#C8321E'; x.fillText(site,ex,588);
   const bw=ex-30-bx; box(bx,567,bw,14,'#EEEEEE');
-  if(n){ x.save(); x.beginPath(); const fw=Math.max(14,bw*n/18); if(x.roundRect) x.roundRect(bx,567,fw,14,7); else x.rect(bx,567,fw,14); x.clip();
-    x.fillStyle='#2E7A5B'; x.fillRect(bx,567,fw,14); if(dn){ x.fillStyle='#2F4F7A'; x.fillRect(bx,567,bw*dn/18,14) } x.restore() }
+  if(n){ x.save(); x.beginPath(); const fw=Math.max(14,bw*n/17); if(x.roundRect) x.roundRect(bx,567,fw,14,7); else x.rect(bx,567,fw,14); x.clip();
+    x.fillStyle='#2E7A5B'; x.fillRect(bx,567,fw,14); if(dn){ x.fillStyle='#2F4F7A'; x.fillRect(bx,567,bw*dn/17,14) } x.restore() }
   return c.toDataURL('image/png').split(',')[1];
 }
 function sharePage(d,story){
   const [y,m,dd]=d.split('-').map(Number), t=`${m}월 ${dd}일 신문 1면: ${story.title}`;
-  const desc=`18곳 중 ${story.papers.length}곳 1면` + (story.summary?` · ${story.summary}`:'');
+  const desc=`17곳 중 ${story.papers.length}곳 1면` + (story.summary?` · ${story.summary}`:'');
   return `<!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${escA(t)} · 오늘의 1면</title>
@@ -277,7 +277,7 @@ async function homeOg(d,story){
   if(LOCAL){ const r=await fetch('/index.html?nc='+Date.now()); if(!r.ok) throw new Error('local '+r.status); html=await r.text() }
   else{ const g=await gh('index.html'); if(!g.ok) throw new Error('GitHub '+g.status); html=unb64((await g.json()).content) }
   const [,m,dd]=d.split('-').map(Number), t=`${m}월 ${dd}일 신문 1면: ${story.title}`;
-  const desc=`18곳 중 ${story.papers.length}곳 1면` + (story.summary?` · ${story.summary}`:'');
+  const desc=`17곳 중 ${story.papers.length}곳 1면` + (story.summary?` · ${story.summary}`:'');
   const set=(prop,val)=>{ html=html.replace(new RegExp(`(<meta property="${prop}" content=")[^"]*(">)`),(_,a,b)=>a+escA(val)+b) };
   set('og:title',t); set('og:description',desc); set('og:image:alt',t);
   set('og:image',`https://1myeon.kr/d/${d}.png?v=${Date.now()}`);
