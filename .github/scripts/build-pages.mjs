@@ -54,7 +54,7 @@ function storyHtml(story) {
   return `<h1 class="hl">${esc(story.title)}</h1><div class="cols"><div class="lead">
       ${story.summary ? `<p class="sum">${esc(story.summary)}</p>` : ''}
       <div class="cntbox">
-        <div class="cnt" style="--h:${heat(ps.length)}"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에 실렸어요</span><div class="bar"><i style="width:${ps.length / 18 * 100}%"></i></div></div>
+        <div class="cnt${ps.length >= 18 ? ' full' : ''}" style="--h:${heat(ps.length)}"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에 실렸어요</span>${ps.length >= 18 ? '<span class="allin">🔥 18곳 모두 1면!</span>' : ''}<div class="bar"><i style="width:${ps.length / 18 * 100}%"></i></div></div>
         ${[['d', '종합일간지', PAPERS.daily, dl.length], ['e', '경제지', PAPERS.econ, el.length]].map(([k, n, list, c]) => `<div class="grp ${k}"><div class="gh">${n} <b>${c}</b>/${list.length}</div><div class="tiles">${list.map(p => { if (!ps.includes(p)) return `<span class="tile">${esc(p)}</span>`; const u = paperUrl(story, p); return u ? `<a class="tile on" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(p)} 기사 보기">✓ ${esc(p)}</a>` : `<span class="tile on">✓ ${esc(p)}</span>`; }).join('')}</div></div>`).join('')}
         ${ps.some(p => paperUrl(story, p)) ? '<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>' : ''}
       </div>
