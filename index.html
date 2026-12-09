@@ -75,17 +75,16 @@ h1.hl{font-size:2.05rem;line-height:1.3;margin:0;padding:24px 0 20px;font-weight
  .tail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 44px;align-items:start}
 }
 .cntbox{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.cnt{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--muted)}
+.cnt{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px;font-size:.82rem;color:var(--muted)}
 .cnt b{color:var(--ink);font-size:1.15rem}
-.bar{flex:1;height:9px;background:var(--bar);border-radius:99px;overflow:hidden;display:flex}
-.bar i{display:block;height:100%}
-.bar .d{background:var(--daily)}.bar .e{background:var(--econ)}
+.bar{flex:1 1 100%;height:16px;background:var(--bar);border-radius:99px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,hsl(220 70% 55%),hsl(var(--h,220) 75% 50%))}
 .split{display:flex;gap:14px;font-size:.78rem;color:var(--muted);margin:8px 0 8px}
 .split span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px;background:var(--c)}
 .cntbox{padding:12px 14px 14px}
-.cnt .big{font-family:var(--gothic);font-weight:700;color:var(--ink);font-size:.85rem;white-space:nowrap}
-.cnt .big b{font-size:1.6rem;line-height:1;letter-spacing:-.03em;margin-right:2px}
-.cnt .cl{font-size:.72rem;line-height:1.3;white-space:nowrap}
+.cnt .big{font-family:var(--gothic);font-weight:700;color:var(--ink);font-size:1.15rem;white-space:nowrap}
+.cnt .big b{color:hsl(var(--h,220) 72% 50%);font-size:2.8rem;line-height:1;letter-spacing:-.03em;margin-right:3px}
+.cnt .cl{font-size:.92rem;line-height:1.3;white-space:nowrap}
 .grp{margin-top:11px}
 .gh{font-family:var(--gothic);font-size:.76rem;font-weight:700;color:var(--muted);margin-bottom:5px}
 .gh b{color:var(--c);font-size:.86rem}
@@ -214,6 +213,7 @@ function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&l
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');setTimeout(()=>e.classList.remove('on'),1800)}
 function pick(j){ return j.story || (j.stories&&j.stories[0]) || null }
 
+const heat=n=>Math.round(220+140*Math.min(1,Math.max(0,(n-6)/12)));
 function render(){
   const f=fmt(cur);
   const i=dates.indexOf(cur);
@@ -227,7 +227,7 @@ function render(){
     $('#main').innerHTML=`<h1 class="hl">${esc(story.title)}</h1><div class="cols"><div class="lead">
       ${story.summary?`<p class="sum">${esc(story.summary)}</p>`:''}
       <div class="cntbox">
-        <div class="cnt"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에<br>실렸어요</span><div class="bar"><i class="d" style="width:${d.length/18*100}%"></i><i class="e" style="width:${e.length/18*100}%"></i></div></div>
+        <div class="cnt" style="--h:${heat(ps.length)}"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에 실렸어요</span><div class="bar"><i style="width:${ps.length/18*100}%"></i></div></div>
         ${[['d','종합일간지',PAPERS.daily,d.length],['e','경제지',PAPERS.econ,e.length]].map(([k,n,list,c])=>`<div class="grp ${k}"><div class="gh">${n} <b>${c}</b>/${list.length}</div><div class="tiles">${list.map(p=>{ if(!ps.includes(p)) return `<span class="tile">${esc(p)}</span>`; const u=paperUrl(p); return u?`<a class="tile on" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(p)} 기사 보기">✓ ${esc(p)}</a>`:`<span class="tile on">✓ ${esc(p)}</span>` }).join('')}</div></div>`).join('')}
         ${ps.some(paperUrl)?'<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>':''}
       </div>

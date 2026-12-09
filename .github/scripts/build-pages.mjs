@@ -45,6 +45,8 @@ const descOf = s => `18곳 중 ${(s.papers || []).length}곳 1면` + (s.summary 
 const titleOf = (d, s) => `${fmt(d).short} 신문 1면: ${s.title}`;
 
 // ---- 그날 1면 본문 (index.html의 render()와 같은 모양) ----
+// 실은 신문 수 → 색 (6곳 이하 파랑 220 … 18곳 빨강 360)
+const heat = n => Math.round(220 + 140 * Math.min(1, Math.max(0, (n - 6) / 12)));
 function storyHtml(story) {
   const ps = story.papers || [], dl = ps.filter(p => DAILY.has(p)), el = ps.filter(p => ECON.has(p));
   const qa = (story.explain || []).filter(x => (x.a || '').trim());
@@ -52,7 +54,7 @@ function storyHtml(story) {
   return `<h1 class="hl">${esc(story.title)}</h1><div class="cols"><div class="lead">
       ${story.summary ? `<p class="sum">${esc(story.summary)}</p>` : ''}
       <div class="cntbox">
-        <div class="cnt"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에<br>실렸어요</span><div class="bar"><i class="d" style="width:${dl.length / 18 * 100}%"></i><i class="e" style="width:${el.length / 18 * 100}%"></i></div></div>
+        <div class="cnt" style="--h:${heat(ps.length)}"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에 실렸어요</span><div class="bar"><i style="width:${ps.length / 18 * 100}%"></i></div></div>
         ${[['d', '종합일간지', PAPERS.daily, dl.length], ['e', '경제지', PAPERS.econ, el.length]].map(([k, n, list, c]) => `<div class="grp ${k}"><div class="gh">${n} <b>${c}</b>/${list.length}</div><div class="tiles">${list.map(p => { if (!ps.includes(p)) return `<span class="tile">${esc(p)}</span>`; const u = paperUrl(story, p); return u ? `<a class="tile on" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(p)} 기사 보기">✓ ${esc(p)}</a>` : `<span class="tile on">✓ ${esc(p)}</span>`; }).join('')}</div></div>`).join('')}
         ${ps.some(p => paperUrl(story, p)) ? '<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>' : ''}
       </div>
