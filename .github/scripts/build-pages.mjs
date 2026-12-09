@@ -41,7 +41,7 @@ function ogImage(d) {
   const v = crypto.createHash('md5').update(fs.readFileSync(f)).digest('hex').slice(0, 10);
   return `${SITE}/d/${d}.png?v=${v}`;
 }
-const descOf = s => `17곳 중 ${(s.papers || []).length}곳 1면` + (s.summary ? ` · ${s.summary}` : '');
+const descOf = s => `18곳 중 ${(s.papers || []).length}곳 1면` + (s.summary ? ` · ${s.summary}` : '');
 const titleOf = (d, s) => `${fmt(d).short} 신문 1면: ${s.title}`;
 
 // ---- 그날 1면 본문 (index.html의 render()와 같은 모양) ----
@@ -52,7 +52,7 @@ function storyHtml(story) {
   return `<h1 class="hl">${esc(story.title)}</h1><div class="cols"><div class="lead">
       ${story.summary ? `<p class="sum">${esc(story.summary)}</p>` : ''}
       <div class="cntbox">
-        <div class="cnt"><span class="big"><b>${ps.length}</b>/17곳</span><span class="cl">신문 1면에<br>실렸어요</span><div class="bar"><i class="d" style="width:${dl.length / 17 * 100}%"></i><i class="e" style="width:${el.length / 17 * 100}%"></i></div></div>
+        <div class="cnt"><span class="big"><b>${ps.length}</b>/18곳</span><span class="cl">신문 1면에<br>실렸어요</span><div class="bar"><i class="d" style="width:${dl.length / 18 * 100}%"></i><i class="e" style="width:${el.length / 18 * 100}%"></i></div></div>
         ${[['d', '종합일간지', PAPERS.daily, dl.length], ['e', '경제지', PAPERS.econ, el.length]].map(([k, n, list, c]) => `<div class="grp ${k}"><div class="gh">${n} <b>${c}</b>/${list.length}</div><div class="tiles">${list.map(p => { if (!ps.includes(p)) return `<span class="tile">${esc(p)}</span>`; const u = paperUrl(story, p); return u ? `<a class="tile on" href="${esc(u)}" target="_blank" rel="noopener" title="${esc(p)} 기사 보기">✓ ${esc(p)}</a>` : `<span class="tile on">✓ ${esc(p)}</span>`; }).join('')}</div></div>`).join('')}
         ${ps.some(p => paperUrl(story, p)) ? '<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>' : ''}
       </div>
@@ -144,7 +144,7 @@ function archivePage() {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>지난 1면 모아보기 · 오늘의 1면</title>
-<meta name="description" content="날짜별로 신문 17곳 1면에 가장 많이 실린 뉴스를 모아 봤어요. 지금까지 ${days.length}일치.">
+<meta name="description" content="날짜별로 신문 18곳 1면에 가장 많이 실린 뉴스를 모아 봤어요. 지금까지 ${days.length}일치.">
 <link rel="canonical" href="${SITE}/d/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="오늘의 1면">
 <meta property="og:title" content="지난 1면 모아보기 · 오늘의 1면">
@@ -210,7 +210,7 @@ ${FOOTER}
 }
 const MAIL = 'wlrudgns10@naver.com';
 const ABOUT = `<h1>오늘의 1면 소개</h1>
-<p><b>오늘의 1면</b>은 매일 아침 주요 신문 17곳의 1면을 비교해, <b>가장 많은 신문이 1면에 올린 뉴스 하나</b>를 골라 쉽게 정리해 드리는 곳이에요.</p>
+<p><b>오늘의 1면</b>은 매일 아침 주요 신문 18곳의 1면을 비교해, <b>가장 많은 신문이 1면에 올린 뉴스 하나</b>를 골라 쉽게 정리해 드리는 곳이에요.</p>
 <h2>왜 1면인가요</h2>
 <p>신문 1면은 그날 편집국이 "가장 중요하다"고 판단한 뉴스예요. 성향이 다른 여러 신문이 같은 뉴스를 동시에 1면에 올렸다면, 그건 오늘 꼭 알아야 할 뉴스일 가능성이 커요. 바쁜 아침, 이 하나만 챙겨도 대화에서 뒤처지지 않도록 돕는 게 목표예요.</p>
 <h2>어떤 신문을 보나요</h2>
@@ -218,10 +218,10 @@ const ABOUT = `<h1>오늘의 1면 소개</h1>
 <li><b>종합일간지 9곳</b>: ${PAPERS.daily.join(', ')}</li>
 <li><b>경제지 ${PAPERS.econ.length}곳</b>: ${PAPERS.econ.join(', ')}</li>
 </ul>
-<p>기준은 스크랩마스터의 중앙일간지·중앙경제지 분류를 따랐어요. 경제지 중 이투데이는 네이버 신문 지면이 없어 뺐어요.</p>
+<p>기준은 스크랩마스터의 중앙일간지·중앙경제지 분류를 따랐어요.</p>
 <h2>어떻게 만드나요</h2>
 <ul>
-<li>매일 아침 17곳의 1면을 직접 보고, 가장 많은 곳에 실린 뉴스를 골라요.</li>
+<li>매일 아침 18곳의 1면을 직접 보고, 가장 많은 곳에 실린 뉴스를 골라요.</li>
 <li>어느 신문이 그 뉴스를 1면에 실었는지 한눈에 보여 드리고, 관련 기사 원문으로 바로 갈 수 있게 연결해요.</li>
 <li>요약은 운영자가 직접 써요. '쉽게 풀기' 해설은 AI 도구의 도움을 받아 초안을 만들고 운영자가 확인해서 올려요.</li>
 <li>지난 1면은 <a href="/d/">날짜별 모아보기</a>에서 볼 수 있어요.</li>
@@ -269,7 +269,7 @@ function write(f, text) { if (fs.existsSync(f) && fs.readFileSync(f, 'utf8') ===
 fs.mkdirSync('d', { recursive: true });
 for (const d of days) write(`d/${d}.html`, dayPage(d));
 write('d/index.html', archivePage());
-write('about.html', infoPage('about.html', '소개', '오늘의 1면은 매일 아침 신문 17곳 1면을 비교해 가장 많이 실린 뉴스 하나를 쉽게 정리해 드려요.', ABOUT));
+write('about.html', infoPage('about.html', '소개', '오늘의 1면은 매일 아침 신문 18곳 1면을 비교해 가장 많이 실린 뉴스 하나를 쉽게 정리해 드려요.', ABOUT));
 write('contact.html', infoPage('contact.html', '문의', '오늘의 1면에 의견이나 오류 제보를 보내 주세요.', CONTACT));
 write('privacy.html', infoPage('privacy.html', '개인정보처리방침', '오늘의 1면 개인정보처리방침', PRIVACY));
 
