@@ -4,10 +4,10 @@
   "title": "서울 아파트값, 95주 만에 하락 전환",
   "summary": "서울 아파트값이 지난해 2월부터 94주 연속 이어진 역대 최장 상승을 멈추고 95주 만에 하락으로 돌아섰다. 한국부동산원이 3일 발표한 11월 다섯째 주 주간 동향에 따르면 서울 아파트 매매가격은 전주보다 0.01% 내렸고, 송파(-0.57%)·강남(-0.35%)·서초(-0.28%) 등 강남3구에서 시작된 하락세가 성동·동작·용산에 이어 마포까지 한강벨트로 번졌다. 대출 규제로 매수 여력이 줄고 추가 하락을 기대하는 관망세가 퍼진 영향으로 풀이되며, 노원 등 서울 외곽과 경기 남부는 여전히 올랐지만 오름폭이 줄어 당분간 약세가 이어질 것이란 전망이 나온다.",
   "links": [
-   "https://n.news.naver.com/article/newspaper/469/0000969300?date=20261204",
-   "https://n.news.naver.com/article/newspaper/025/0003570085?date=20261204",
-   "https://n.news.naver.com/article/newspaper/020/0003767361?date=20261204",
-   "https://n.news.naver.com/article/newspaper/011/0004689168?date=20261204"
+   "https://www.hankookilbo.com/news/article/A2026120310350001282",
+   "https://www.joongang.co.kr/article/25484533",
+   "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
+   "https://www.sedaily.com/article/20122506"
   ],
   "papers": [
    "경향신문",
@@ -38,22 +38,22 @@
   ],
   "cards": [
    {
-    "url": "https://n.news.naver.com/article/newspaper/469/0000969300?date=20261204",
+    "url": "https://www.hankookilbo.com/news/article/A2026120310350001282",
     "title": "강남·용산 이어 마포까지 내렸다… 서울 아파트값 1년 10개월 만에 하락세",
     "image": "https://imgnews.pstatic.net/image/469/2026/12/03/0000969300_001_20261204061243675.jpg?type=w800"
    },
    {
-    "url": "https://n.news.naver.com/article/newspaper/025/0003570085?date=20261204",
+    "url": "https://www.joongang.co.kr/article/25484533",
     "title": "서울 집값, 95주 만에 하락 전환",
     "image": "https://imgnews.pstatic.net/image/025/2026/12/04/0003570085_001_20261204003711172.jpg?type=w800"
    },
    {
-    "url": "https://n.news.naver.com/article/newspaper/020/0003767361?date=20261204",
+    "url": "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
     "title": "서울 아파트값, 95주만에 꺾였다",
     "image": "https://imgnews.pstatic.net/image/020/2026/12/04/0003767361_001_20261204072509643.jpg?type=w800"
    },
    {
-    "url": "https://n.news.naver.com/article/newspaper/011/0004689168?date=20261204",
+    "url": "https://www.sedaily.com/article/20122506",
     "title": "‘불패’ 서울 집값, 95주 만에 하락",
     "image": "https://imgnews.pstatic.net/image/011/2026/12/03/0004689168_001_20261203233722706.jpg?type=w800"
    }
