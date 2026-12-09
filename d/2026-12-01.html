@@ -72,17 +72,16 @@ h1.hl{font-size:2.05rem;line-height:1.3;margin:0;padding:24px 0 20px;font-weight
  .tail{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:0 44px;align-items:start}
 }
 .cntbox{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-.cnt{display:flex;align-items:center;gap:10px;font-size:.82rem;color:var(--muted)}
+.cnt{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px;font-size:.82rem;color:var(--muted)}
 .cnt b{color:var(--ink);font-size:1.15rem}
-.bar{flex:1;height:9px;background:var(--bar);border-radius:99px;overflow:hidden;display:flex}
-.bar i{display:block;height:100%}
-.bar .d{background:var(--daily)}.bar .e{background:var(--econ)}
+.bar{flex:1 1 100%;height:16px;background:var(--bar);border-radius:99px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,hsl(220 70% 55%),hsl(var(--h,220) 75% 50%))}
 .split{display:flex;gap:14px;font-size:.78rem;color:var(--muted);margin:8px 0 8px}
 .split span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px;vertical-align:-1px;background:var(--c)}
 .cntbox{padding:12px 14px 14px}
-.cnt .big{font-family:var(--gothic);font-weight:700;color:var(--ink);font-size:.85rem;white-space:nowrap}
-.cnt .big b{font-size:1.6rem;line-height:1;letter-spacing:-.03em;margin-right:2px}
-.cnt .cl{font-size:.72rem;line-height:1.3;white-space:nowrap}
+.cnt .big{font-family:var(--gothic);font-weight:700;color:var(--ink);font-size:1.15rem;white-space:nowrap}
+.cnt .big b{color:hsl(var(--h,220) 72% 50%);font-size:2.8rem;line-height:1;letter-spacing:-.03em;margin-right:3px}
+.cnt .cl{font-size:.92rem;line-height:1.3;white-space:nowrap}
 .grp{margin-top:11px}
 .gh{font-family:var(--gothic);font-size:.76rem;font-weight:700;color:var(--muted);margin-bottom:5px}
 .gh b{color:var(--c);font-size:.86rem}
@@ -165,7 +164,7 @@ footer nav{display:flex;gap:12px;justify-content:center;margin-top:6px}
 <h1 class="hl">김정은 첫 국빈 방중…시진핑과 정상회담</h1><div class="cols"><div class="lead">
       <p class="sum">김정은 북한 국무위원장이 시진핑 중국 국가주석 초청으로 1일부터 3일까지 중국을 방문한다. 집권 후 첫 국빈 방중으로, 북한 최고지도자로는 1982년 김일성 이후 44년 만이다. 이달 중순 G20 정상회의를 앞두고 경제협력과 대미 전략을 조율할 것으로 보인다.</p>
       <div class="cntbox">
-        <div class="cnt"><span class="big"><b>14</b>/18곳</span><span class="cl">신문 1면에<br>실렸어요</span><div class="bar"><i class="d" style="width:50%"></i><i class="e" style="width:27.77777777777778%"></i></div></div>
+        <div class="cnt" style="--h:313"><span class="big"><b>14</b>/18곳</span><span class="cl">신문 1면에 실렸어요</span><div class="bar"><i style="width:77.77777777777779%"></i></div></div>
         <div class="grp d"><div class="gh">종합일간지 <b>9</b>/9</div><div class="tiles"><a class="tile on" href="https://www.khan.co.kr/article/202611302119005" target="_blank" rel="noopener" title="경향신문 기사 보기">✓ 경향신문</a><span class="tile on">✓ 국민일보</span><span class="tile on">✓ 동아일보</span><span class="tile on">✓ 서울신문</span><span class="tile on">✓ 세계일보</span><a class="tile on" href="https://www.chosun.com/politics/diplomacy-defense/2026/12/01/EP6GZQSDKFBO5DORFKG2TMHMZM/" target="_blank" rel="noopener" title="조선일보 기사 보기">✓ 조선일보</a><a class="tile on" href="https://www.joongang.co.kr/article/25483412" target="_blank" rel="noopener" title="중앙일보 기사 보기">✓ 중앙일보</a><span class="tile on">✓ 한겨레</span><span class="tile on">✓ 한국일보</span></div></div><div class="grp e"><div class="gh">경제지 <b>5</b>/9</div><div class="tiles"><span class="tile">디지털타임스</span><span class="tile">머니투데이</span><span class="tile on">✓ 서울경제</span><span class="tile on">✓ 아주경제</span><span class="tile on">✓ 이데일리</span><span class="tile">이투데이</span><span class="tile">전자신문</span><span class="tile on">✓ 파이낸셜뉴스</span><span class="tile on">✓ 한국경제</span></div></div>
         <p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>
       </div>
