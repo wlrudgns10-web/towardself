@@ -7,8 +7,28 @@
    "https://www.chosun.com/economy/tech_it/2026/11/24/WXBYKHFBDJE2XBL2H7IG2CZ3XM/",
    "https://www.donga.com/news/Inter/article/all/20261125/135084705/2",
    "https://www.chosun.com/economy/tech_it/2026/11/25/XRCMDBSJEVE2VI4GU3N74OKQTU/",
-   "https://www.khan.co.kr/article/202611250600131"
+   "https://www.khan.co.kr/article/202611250600131",
+   "https://www.dt.co.kr/article/12097007",
+   "https://www.mt.co.kr/world/2026/11/25/2026112415395425458"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12097007",
+   "머니투데이": "https://www.mt.co.kr/world/2026/11/25/2026112415395425458",
+   "서울경제": "https://www.sedaily.com/article/20118435",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03978646645649000&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261124000359",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611241814142177",
+   "한국경제": "https://www.hankyung.com/article/2026112477591",
+   "경향신문": "https://www.khan.co.kr/article/202611250600071",
+   "국민일보": "https://www.kmib.co.kr/article/20261124502043",
+   "동아일보": "https://www.donga.com/news/Inter/article/all/20261125/135084636/2",
+   "서울신문": "https://www.seoul.co.kr/news/international/USA-amrica/2026/11/25/20261125001004",
+   "세계일보": "https://www.segye.com/newsView/20261124516391",
+   "조선일보": "https://www.chosun.com/economy/tech_it/2026/11/25/53BEBHRDGJHNTH2IRFH5ZEN7YY/",
+   "중앙일보": "https://www.joongang.co.kr/article/25481683",
+   "한겨레": "https://www.hani.co.kr/arti/international/america/1288841.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026112410040005719"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -63,6 +83,16 @@
     "url": "https://www.khan.co.kr/article/202611250600131",
     "title": "국가안보도 도덕성도 시장·이윤 앞에선 ‘뒷전’···선 넘는 트럼프 ‘황금만능주의’",
     "image": "https://img.khan.co.kr/news/2026/11/25/rcv.YNA.20261124.PRU20261124120001009_P1.jpg"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12097007",
+    "title": "[기획] 젠슨 황의 ‘부활’… ‘AI 랠리’ 불씨 살렸다",
+    "image": "https://imgnews.pstatic.net/image/029/2026/11/24/0003060927_001_20261124195017838.jpg?type=w800"
+   },
+   {
+    "url": "https://www.mt.co.kr/world/2026/11/25/2026112415395425458",
+    "title": "감독 트럼프·주연 젠슨황…'1조달러' 드라마 글로벌증시 폭죽",
+    "image": "https://imgnews.pstatic.net/image/008/2026/11/24/0005445846_001_20261125041633475.jpg?type=w800"
    }
   ]
  }

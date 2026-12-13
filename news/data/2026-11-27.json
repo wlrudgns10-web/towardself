@@ -7,8 +7,23 @@
    "https://www.chosun.com/economy/economy_general/2026/11/27/F7SKWKCNJZEBHNI56JZQY6RV3Q/",
    "https://etoday.co.kr/news/view/2653240",
    "https://sedaily.com/article/20119491",
-   "https://www.hankookilbo.com/news/article/A2026112514410005671"
+   "https://www.hankookilbo.com/news/article/A2026112514410005671",
+   "https://www.mt.co.kr/economy/2026/11/27/2026112609440331836",
+   "https://www.edaily.co.kr/News/Read?newsId=04303366645649656&mediaCodeNo=257"
   ],
+  "paperLinks": {
+   "머니투데이": "https://www.mt.co.kr/economy/2026/11/27/2026112609440331836",
+   "서울경제": "https://www.sedaily.com/article/20119488",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04303366645649656&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611261807093468",
+   "한국경제": "https://www.hankyung.com/article/2026112631371",
+   "국민일보": "https://www.kmib.co.kr/article/20261126501708",
+   "동아일보": "https://www.donga.com/news/Economy/article/all/20261127/135099715/2",
+   "서울신문": "https://www.seoul.co.kr/news/economy/finance/2026/11/27/20261127001004",
+   "세계일보": "https://www.segye.com/newsView/20261126517004",
+   "중앙일보": "https://www.joongang.co.kr/article/25482437",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026112514410005671"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -61,6 +76,16 @@
     "url": "https://www.hankookilbo.com/news/article/A2026112514410005671",
     "title": "올해만 세 차례 금리 인상… 한은, 기준금리 연 3.25%로 올렸다-경제ㅣ한국일보",
     "image": "https://newsimg.hankookilbo.com/2026/11/26/cc6d986a-a6b4-463d-9f42-91fba84e16de.jpg"
+   },
+   {
+    "url": "https://www.mt.co.kr/economy/2026/11/27/2026112609440331836",
+    "title": "한은, 기준금리 3.25%로 인상…내년 韓성장률 '4.1%' 파격 전망",
+    "image": "https://imgnews.pstatic.net/image/008/2026/11/27/0005447180_001_20261127042010983.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04303366645649656&mediaCodeNo=257",
+    "title": "내년 4.1% 성장한다...내년에도 또 금리 올린다",
+    "image": "https://imgnews.pstatic.net/image/018/2026/11/26/0006416242_001_20261127081610994.jpg?type=w800"
    }
   ]
  }

@@ -7,8 +7,27 @@
    "https://www.khan.co.kr/article/202611182130005#ENT",
    "https://www.kmib.co.kr/article/20261118502384",
    "https://www.hankyung.com/article/202611185061i",
-   "https://m.etoday.co.kr/news/view/2649961"
+   "https://m.etoday.co.kr/news/view/2649961",
+   "https://www.mt.co.kr/politics/2026/11/19/2026111819073459823",
+   "https://www.sedaily.com/article/20116099"
   ],
+  "paperLinks": {
+   "머니투데이": "https://www.mt.co.kr/politics/2026/11/19/2026111819073459823",
+   "서울경제": "https://www.sedaily.com/article/20116099",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03854006645647032&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261118000512",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611181833543918",
+   "한국경제": "https://www.hankyung.com/article/2026111855971",
+   "경향신문": "https://www.khan.co.kr/article/202611182130005",
+   "국민일보": "https://www.kmib.co.kr/article/20261118502319",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261119/135050678/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/diplomacy/2026/11/19/20261119001006",
+   "세계일보": "https://www.segye.com/newsView/20261118517039",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/11/19/635OEHJRQFA6FNHBUYWQXJOJG4/",
+   "중앙일보": "https://www.joongang.co.kr/article/25479972",
+   "한겨레": "https://www.hani.co.kr/arti/politics/politics_general/1288035.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026111817200002509"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -62,6 +81,16 @@
     "url": "https://m.etoday.co.kr/news/view/2649961",
     "title": "K콘텐츠·관광 빗장 푼다⋯한ㆍ중 FTA 후속협상 타결",
     "image": "https://img.etoday.co.kr/pto_db/2026/11/20261118165632_2419824_1200_899.jpg"
+   },
+   {
+    "url": "https://www.mt.co.kr/politics/2026/11/19/2026111819073459823",
+    "title": "韓中 FTA 타결… 한한령 해빙 무드",
+    "image": "https://imgnews.pstatic.net/image/008/2026/11/19/0005443235_001_20261119030511302.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20116099",
+    "title": "中, 10년 만에 한한령 푼다",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/18/0004683666_001_20261118233627964.jpg?type=w800"
    }
   ]
  }

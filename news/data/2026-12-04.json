@@ -7,8 +7,23 @@
    "https://www.hankookilbo.com/news/article/A2026120310350001282",
    "https://www.joongang.co.kr/article/25484533",
    "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
-   "https://www.sedaily.com/article/20122506"
+   "https://www.sedaily.com/article/20122506",
+   "https://www.dt.co.kr/article/12098738",
+   "https://www.mt.co.kr/estate/2026/12/04/2026120311384040270"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12098738",
+   "머니투데이": "https://www.mt.co.kr/estate/2026/12/04/2026120311384040270",
+   "서울경제": "https://www.sedaily.com/article/20122506",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03768726645674912&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612031822229948",
+   "경향신문": "https://www.khan.co.kr/article/202612032153005",
+   "동아일보": "https://www.donga.com/news/Economy/article/all/20261204/135140884/2",
+   "세계일보": "https://www.segye.com/newsView/20261203517574",
+   "조선일보": "https://www.chosun.com/economy/real_estate/2026/12/04/G4DMPS7NKNDNFBQOJS3WECLZPE/",
+   "중앙일보": "https://www.joongang.co.kr/article/25484533",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120310350001282"
+  },
   "papers": [
    "경향신문",
    "동아일보",
@@ -56,6 +71,16 @@
     "url": "https://www.sedaily.com/article/20122506",
     "title": "‘불패’ 서울 집값, 95주 만에 하락",
     "image": "https://imgnews.pstatic.net/image/011/2026/12/03/0004689168_001_20261203233722706.jpg?type=w800"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12098738",
+    "title": "서울 집값 마이너스… '95주 랠리' 끝났다",
+    "image": "https://imgnews.pstatic.net/image/029/2026/12/03/0003062629_001_20261203190008021.png?type=w800"
+   },
+   {
+    "url": "https://www.mt.co.kr/estate/2026/12/04/2026120311384040270",
+    "title": "'94주' 역대 최장기 상승 찍고...\"서울 아파트값 드디어 하락\"",
+    "image": "https://imgnews.pstatic.net/image/008/2026/12/03/0005450311_001_20261204041804221.jpg?type=w800"
    }
   ]
  }

@@ -7,8 +7,21 @@
    "https://www.chosun.com/national/court_law/2026/11/26/SW2FRAK4CZDGVACSFEVTQRVBTQ/",
    "https://www.khan.co.kr/article/202611251624001",
    "https://etoday.co.kr/news/view/2652986",
-   "https://www.donga.com/news/Society/article/all/20261125/135089058/1"
+   "https://www.donga.com/news/Society/article/all/20261125/135089058/1",
+   "https://www.kmib.co.kr/article/20261125501882",
+   "https://www.seoul.co.kr/news/society/law/2026/11/26/20261126001006"
   ],
+  "paperLinks": {
+   "경향신문": "https://www.khan.co.kr/article/202611252127025",
+   "국민일보": "https://www.kmib.co.kr/article/20261125501882",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261126/135092306/2",
+   "서울신문": "https://www.seoul.co.kr/news/society/law/2026/11/26/20261126001006",
+   "세계일보": "https://www.segye.com/newsView/20261125516068",
+   "조선일보": "https://www.chosun.com/national/court_law/2026/11/26/SW2FRAK4CZDGVACSFEVTQRVBTQ/",
+   "중앙일보": "https://www.joongang.co.kr/article/25482038",
+   "한겨레": "https://www.hani.co.kr/arti/politics/politics_general/1289135.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026112516150001518"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -54,6 +67,16 @@
     "url": "https://www.donga.com/news/Society/article/all/20261125/135089058/1",
     "title": "",
     "image": ""
+   },
+   {
+    "url": "https://www.kmib.co.kr/article/20261125501882",
+    "title": "조희대 탄핵 추진에 창원지법 판사들 들고 일어났다",
+    "image": "https://imgnews.pstatic.net/image/005/2026/11/25/0001887448_001_20261125231812133.jpg?type=w800"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/society/law/2026/11/26/20261126001006",
+    "title": "판사들 첫 집단 반발 나왔다…“법관 탄핵은 헌법가치 훼손”",
+    "image": "https://imgnews.pstatic.net/image/081/2026/11/26/0003703234_001_20261126050118933.jpg?type=w800"
    }
   ]
  }

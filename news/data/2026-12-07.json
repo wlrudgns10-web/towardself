@@ -7,8 +7,19 @@
    "https://m.news.nate.com/view/20261207n01118",
    "https://www.khan.co.kr/article/202612062119025/",
    "https://www.fnnews.com/news/202612061120391158",
-   "https://m.news.nate.com/view/20261207n01220"
+   "https://m.news.nate.com/view/20261207n01220",
+   "https://www.kmib.co.kr/article/20261206501227",
+   "https://www.donga.com/news/Politics/article/all/20261207/135152459/2"
   ],
+  "paperLinks": {
+   "경향신문": "https://www.khan.co.kr/article/202612062119025",
+   "국민일보": "https://www.kmib.co.kr/article/20261206501227",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261207/135152459/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/2026/12/07/20261207001004",
+   "세계일보": "https://www.segye.com/newsView/20261206508676",
+   "한겨레": "https://www.hani.co.kr/arti/politics/politics_general/1290774.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120616100003404"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -53,6 +64,16 @@
     "url": "https://m.news.nate.com/view/20261207n01220",
     "title": "반기든 정청래·원칙론 김민석…李대통령, 오늘 金·鄭 등과 靑서 만찬 : 네이트 뉴스",
     "image": "https://news.nateimg.co.kr/orgImg/na/2026/12/07/8063301_high.jpg"
+   },
+   {
+    "url": "https://www.kmib.co.kr/article/20261206501227",
+    "title": "정청래, 靑만찬 전날 ‘反김민석’ 깃발",
+    "image": "https://imgnews.pstatic.net/image/005/2026/12/06/0001889524_001_20261206190621682.jpg?type=w800"
+   },
+   {
+    "url": "https://www.donga.com/news/Politics/article/all/20261207/135152459/2",
+    "title": "靑 만찬 하루 전날, 정청래 ‘反김민석’ 깃발",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/07/0003767812_001_20261207043305139.jpg?type=w800"
    }
   ]
  }

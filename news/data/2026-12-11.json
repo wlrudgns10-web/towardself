@@ -7,8 +7,25 @@
    "https://www.khan.co.kr/article/202612102125025",
    "https://www.donga.com/news/Politics/article/all/20261211/135181141/2",
    "https://www.joongang.co.kr/article/25486610",
-   "https://www.hankookilbo.com/news/article/A2026121018440003092"
+   "https://www.hankookilbo.com/news/article/A2026121018440003092",
+   "https://www.dt.co.kr/article/12100114",
+   "https://www.sedaily.com/article/20125396"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12100114",
+   "서울경제": "https://www.sedaily.com/article/20125396",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04362406645677208&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612101835456225",
+   "한국경제": "https://www.hankyung.com/article/2026121028401",
+   "경향신문": "https://www.khan.co.kr/article/202612102125025",
+   "국민일보": "https://www.kmib.co.kr/article/20261210502129",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261211/135181141/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/2026/12/11/20261211001005",
+   "세계일보": "https://www.segye.com/newsView/20261210519524",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/12/11/L4BAFPKEZFEOBHQZ2A2TSGOYQU/",
+   "한겨레": "https://www.hani.co.kr/arti/politics/politics_general/1291510.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026121016010000020"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -59,6 +76,16 @@
     "url": "https://www.hankookilbo.com/news/article/A2026121018440003092",
     "title": "6분간 탄핵 사유 조목조목 반박한 조희대… \"의결 유감, 불행한 사태\"",
     "image": "https://imgnews.pstatic.net/image/469/2026/12/10/0000970735_001_20261211061111473.jpg?type=w800"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12100114",
+    "title": "조희대 탄핵안 가결… 초유의 사법수장 직무정지",
+    "image": "https://imgnews.pstatic.net/image/029/2026/12/10/0003063982_001_20261210194809717.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20125396",
+    "title": "헌정사 첫 대법원장 탄핵…조희대 직무정지",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/10/0004691685_001_20261210233611646.jpg?type=w800"
    }
   ]
  }

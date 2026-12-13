@@ -7,8 +7,24 @@
    "https://www.joongang.co.kr/article/25483412",
    "https://www.chosun.com/politics/diplomacy-defense/2026/12/01/EP6GZQSDKFBO5DORFKG2TMHMZM/",
    "https://www.etoday.co.kr/news/view/2654827",
-   "https://www.khan.co.kr/article/202611302119005"
+   "https://www.khan.co.kr/article/202611302119005",
+   "https://www.sedaily.com/article/20120847",
+   "https://www.edaily.co.kr/News/Read?newsId=01908966645650968&mediaCodeNo=257"
   ],
+  "paperLinks": {
+   "서울경제": "https://www.sedaily.com/article/20120847",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01908966645650968&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611301847487137",
+   "경향신문": "https://www.khan.co.kr/article/202611302125015",
+   "국민일보": "https://www.kmib.co.kr/article/20261130501639",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261201/135118908/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/north/2026/12/01/20261201001009",
+   "세계일보": "https://www.segye.com/newsView/20261130516373",
+   "조선일보": "https://www.chosun.com/politics/diplomacy-defense/2026/12/01/EP6GZQSDKFBO5DORFKG2TMHMZM/",
+   "중앙일보": "https://www.joongang.co.kr/article/25483419",
+   "한겨레": "https://www.hani.co.kr/arti/politics/defense/1289816.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026113010120001934"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -59,6 +75,16 @@
     "url": "https://www.khan.co.kr/article/202611302119005",
     "title": "김정은 ‘최고 예우’ 3박4일…경제·군사 협력 구체화 나설 듯",
     "image": "https://img.khan.co.kr/news/2026/11/30/l_2026120101000035500091591.jpg"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20120847",
+    "title": "김정은, 첫 국빈 訪中…6개월 만에 習과 정상회담",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/30/0004687764_001_20261130233129816.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=01908966645650968&mediaCodeNo=257",
+    "title": "北 “김정은, 시진핑 초청으로 곧 중국 방문”",
+    "image": "https://imgnews.pstatic.net/image/018/2026/11/30/0006417413_001_20261130190607306.jpg?type=w800"
    }
   ]
  }

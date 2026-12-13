@@ -7,8 +7,23 @@
    "https://www.hani.co.kr/arti/politics/bluehouse/1291124.html",
    "https://www.hankookilbo.com/news/article/A2026120810180002700",
    "https://www.donga.com/news/Society/article/all/20261209/135165735/2",
-   "https://www.segye.com/newsView/20261208515726"
+   "https://www.segye.com/newsView/20261208515726",
+   "https://www.edaily.co.kr/News/Read?newsId=03837606645676552&mediaCodeNo=257",
+   "https://www.fnnews.com/news/202612081820589401"
   ],
+  "paperLinks": {
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03837606645676552&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612081820589401",
+   "경향신문": "https://www.khan.co.kr/article/202612082114005",
+   "국민일보": "https://www.kmib.co.kr/article/20261208501984",
+   "동아일보": "https://www.donga.com/news/Society/article/all/20261209/135165735/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/2026/12/09/20261209001006",
+   "세계일보": "https://www.segye.com/newsView/20261208515726",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/12/09/UMIOKFXTMBE7BI3PS7QSEAFLTU/",
+   "중앙일보": "https://www.joongang.co.kr/article/25485829",
+   "한겨레": "https://www.hani.co.kr/arti/politics/bluehouse/1291124.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120810180002700"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -56,6 +71,16 @@
     "url": "https://www.segye.com/newsView/20261208515726",
     "title": "촉법소년 기준 14세→13세로… 李 “일단 시행해 보자”",
     "image": "https://imgnews.pstatic.net/image/022/2026/12/08/20261208516374_20261209070814312.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03837606645676552&mediaCodeNo=257",
+    "title": "촉법소년 기준 14→13세로 하향",
+    "image": "https://imgnews.pstatic.net/image/018/2026/12/08/0006422228_001_20261208192614065.jpg?type=w800"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612081820589401",
+    "title": "만 13세도 형사처벌 가능…'촉법소년' 한살 낮춘다",
+    "image": "https://ssl.pstatic.net/static.news/image/news/ogtag/navernews_800x420_20221201.jpg"
    }
   ]
  }

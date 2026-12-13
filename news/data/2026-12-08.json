@@ -7,8 +7,28 @@
    "https://www.hani.co.kr/arti/economy/marketing/1290867.html",
    "https://www.hankookilbo.com/news/article/A2026120714540005328",
    "https://www.kmib.co.kr/article/20261207501671",
-   "https://www.joongang.co.kr/article/25485498"
+   "https://www.joongang.co.kr/article/25485498",
+   "https://www.dt.co.kr/article/12099383",
+   "https://www.mt.co.kr/industry/2026/12/08/2026120714364351573"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12099383",
+   "머니투데이": "https://www.mt.co.kr/industry/2026/12/08/2026120714364351573",
+   "서울경제": "https://www.sedaily.com/article/20123765",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03611286645676224&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261207000350",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612071830553810",
+   "한국경제": "https://www.hankyung.com/article/2026120748971",
+   "경향신문": "https://www.khan.co.kr/article/202612072108005",
+   "국민일보": "https://www.kmib.co.kr/article/20261207501671",
+   "동아일보": "https://www.donga.com/news/Economy/article/all/20261208/135159252/2",
+   "서울신문": "https://www.seoul.co.kr/news/economy/industry/2026/12/08/20261208001008",
+   "세계일보": "https://www.segye.com/newsView/20261207515415",
+   "조선일보": "https://www.chosun.com/economy/industry-company/2026/12/08/DVIKKDERIRD37FTRY6JV6XTVFI/",
+   "중앙일보": "https://www.joongang.co.kr/article/25485498",
+   "한겨레": "https://www.hani.co.kr/arti/economy/marketing/1290867.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120714540005328"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -61,6 +81,16 @@
     "url": "https://www.joongang.co.kr/article/25485498",
     "title": "기관단총 들고 24시간 쏜다…전세계 뚫는 대해킹 시대",
     "image": "https://imgnews.pstatic.net/image/025/2026/12/08/0003570839_001_20261208053530953.jpg?type=w800"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12099383",
+    "title": "[기획] 해킹에 멈춘 LG엔솔… 韓제조업 ‘보안쇼크’",
+    "image": "https://imgnews.pstatic.net/image/029/2026/12/07/0003063266_001_20261207190810845.png?type=w800"
+   },
+   {
+    "url": "https://www.mt.co.kr/industry/2026/12/08/2026120714364351573",
+    "title": "사이버 공격에 LG에너지솔루션 글로벌 사업장 '올 셧다운'",
+    "image": "https://imgnews.pstatic.net/image/008/2026/12/07/0005451825_001_20261208041952746.jpg?type=w800"
    }
   ]
  }

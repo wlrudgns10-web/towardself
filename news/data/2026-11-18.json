@@ -7,8 +7,27 @@
    "https://www.joongang.co.kr/article/25479641",
    "https://www.donga.com/news/Society/article/all/20261118/135043061/2",
    "https://www.hankyung.com/article/2026111832187",
-   "https://www.etoday.co.kr/news/view/2649726?trc=main_top"
+   "https://www.etoday.co.kr/news/view/2649726?trc=main_top",
+   "https://www.dt.co.kr/article/12095737",
+   "https://www.sedaily.com/article/20115556"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12095737",
+   "서울경제": "https://www.sedaily.com/article/20115556",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04211526645646704&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261117000355",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611171845062676",
+   "한국경제": "https://www.hankyung.com/article/2026111730851",
+   "경향신문": "https://www.khan.co.kr/article/202611172126025",
+   "국민일보": "https://www.kmib.co.kr/article/20261117501901",
+   "동아일보": "https://www.donga.com/news/Society/article/all/20261118/135043031/2",
+   "서울신문": "https://www.seoul.co.kr/news/society/education-news/2026/11/18/20261118001006",
+   "세계일보": "https://www.segye.com/newsView/20261117515929",
+   "조선일보": "https://www.chosun.com/national/education/2026/11/18/YJ72OU6WKNFHDHY3ZBCGS7JYUY/",
+   "중앙일보": "https://www.joongang.co.kr/article/25479610",
+   "한겨레": "https://www.hani.co.kr/arti/society/schooling/1287826.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026111717020003763"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -63,6 +82,16 @@
     "url": "https://www.etoday.co.kr/news/view/2649726?trc=main_top",
     "title": "수능 하루 전 필기구 규정 변경⋯‘흑색 연필’만 휴대 가능",
     "image": "https://img.etoday.co.kr/pto_db/2026/11/20261118112819_2419509_1200_751.jpg"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12095737",
+    "title": "“단추·안경까지 다 뜯어본다”… 정부, 수능 초강수 대책",
+    "image": "https://imgnews.pstatic.net/image/029/2026/11/17/0003059666_001_20261117195909588.png?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20115556",
+    "title": "IT 강국의 AI 커닝 대책…“모든 단추에 스티커”",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/17/0004683201_001_20261117233119973.jpg?type=w800"
    }
   ]
  }

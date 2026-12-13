@@ -7,8 +7,23 @@
    "https://www.khan.co.kr/article/202612012147015#ENT",
    "https://www.chosun.com/international/international_general/2026/12/02/E3LBVZC4K5FTFLOCCIDUY7UZOQ/",
    "https://etoday.co.kr/news/view/2655512",
-   "https://seoul.co.kr/news/international/2026/12/02/20261202003003"
+   "https://seoul.co.kr/news/international/2026/12/02/20261202003003",
+   "https://www.mt.co.kr/world/2026/12/02/2026120115181853209",
+   "https://www.sedaily.com/article/20121419"
   ],
+  "paperLinks": {
+   "머니투데이": "https://www.mt.co.kr/world/2026/12/02/2026120115181853209",
+   "서울경제": "https://www.sedaily.com/article/20121419",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04588726645674256&mediaCodeNo=257",
+   "경향신문": "https://www.khan.co.kr/article/202612012147015",
+   "국민일보": "https://www.kmib.co.kr/article/20261201502265",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261202/135126365/2",
+   "서울신문": "https://www.seoul.co.kr/news/international/2026/12/02/20261202001004",
+   "세계일보": "https://www.segye.com/newsView/20261201519774",
+   "조선일보": "https://www.chosun.com/international/international_general/2026/12/02/E3LBVZC4K5FTFLOCCIDUY7UZOQ/",
+   "한겨레": "https://www.hani.co.kr/arti/international/china/1290061.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120120450004800"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -61,6 +76,16 @@
     "url": "https://seoul.co.kr/news/international/2026/12/02/20261202003003",
     "title": "비핵화 언급 없었다… “북중 고위급 교류·경제협력 강화”",
     "image": "https://img.seoul.co.kr//img/upload/2026/12/01/SSC_20261201221118_O2.jpg.webp"
+   },
+   {
+    "url": "https://www.mt.co.kr/world/2026/12/02/2026120115181853209",
+    "title": "김정은, 첫 中 국빈방문…베이징 도착해 北대사관 향한 듯",
+    "image": "https://imgnews.pstatic.net/image/008/2026/12/01/0005449036_001_20261202041935670.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20121419",
+    "title": "金 “북중, 대외 제1전략사업” 習 “북한체제, 확고한 지지”",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/01/0004688327_001_20261201233611766.jpg?type=w800"
    }
   ]
  }

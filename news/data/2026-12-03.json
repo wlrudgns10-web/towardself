@@ -7,8 +7,26 @@
    "https://www.hankyung.com/article/2026120258821",
    "https://sedaily.com/article/20121947",
    "https://www.segye.com/newsView/20261202517302",
-   "https://m.news.nate.com/view/20261202n38985"
+   "https://m.news.nate.com/view/20261202n38985",
+   "https://www.dt.co.kr/article/12098449",
+   "https://www.edaily.co.kr/News/Read?newsId=03893366645674584&mediaCodeNo=257"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12098449",
+   "서울경제": "https://www.sedaily.com/article/20121947",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03893366645674584&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261202000328",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612021834588523",
+   "한국경제": "https://www.hankyung.com/article/2026120258821",
+   "경향신문": "https://www.khan.co.kr/article/202612022141015",
+   "국민일보": "https://www.kmib.co.kr/article/20261202502205",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261203/135134101/2",
+   "서울신문": "https://www.seoul.co.kr/news/economy/2026/12/03/20261203001005",
+   "세계일보": "https://www.segye.com/newsView/20261202517302",
+   "조선일보": "https://www.chosun.com/politics/assembly/2026/12/03/EMW6DEP27ZDDDAPSFF2DQJ2ZHY/",
+   "한겨레": "https://www.hani.co.kr/arti/politics/politics_general/1290277.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120215410003800"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -63,6 +81,16 @@
     "url": "https://m.news.nate.com/view/20261202n38985",
     "title": "\"미래 약탈\" 외치고 4.1조 더 늘렸다…여야 '825조 수퍼예산' 통과 : 네이트 뉴스",
     "image": "https://news.nateimg.co.kr/orgImg/jo/2026/12/02/fc1a52a3-a710-4d6a-a4ee-cb1cdd6ee222.jpg"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12098449",
+    "title": "초슈퍼예산도 모자라… 여야 4.1조 담합 증액",
+    "image": "https://imgnews.pstatic.net/image/029/2026/12/02/0003062343_001_20261202193710956.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03893366645674584&mediaCodeNo=257",
+    "title": "마라톤 협상 끝 '초슈퍼 예산' 탄생…\"총선용\" 비판도",
+    "image": "https://imgnews.pstatic.net/image/018/2026/12/02/0006419113_001_20261202194617993.jpg?type=w800"
    }
   ]
  }

@@ -7,8 +7,26 @@
    "https://etoday.co.kr/news/view/2651809",
    "https://www.chosun.com/politics/blue_house/2026/11/24/IGBP72H3ENGP5A3MDWWJPP3BLM/",
    "https://www.khan.co.kr/article/202611232124005",
-   "https://www.donga.com/news/Politics/article/all/20261123/135074179/1"
+   "https://www.donga.com/news/Politics/article/all/20261123/135074179/1",
+   "https://www.dt.co.kr/article/12096709",
+   "https://www.sedaily.com/article/20117904"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12096709",
+   "서울경제": "https://www.sedaily.com/article/20117904",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03480086645648672&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611231802267551",
+   "한국경제": "https://www.hankyung.com/article/2026112350721",
+   "경향신문": "https://www.khan.co.kr/article/202611232124005",
+   "국민일보": "https://www.kmib.co.kr/article/20261123501679",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261124/135077743/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/2026/11/24/20261124001008",
+   "세계일보": "https://www.segye.com/newsView/20261123515103",
+   "조선일보": "https://www.chosun.com/politics/blue_house/2026/11/24/IGBP72H3ENGP5A3MDWWJPP3BLM/",
+   "중앙일보": "https://www.joongang.co.kr/article/25481292",
+   "한겨레": "https://www.hani.co.kr/arti/politics/bluehouse/1288745.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026112316440004374"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -62,6 +80,16 @@
     "url": "https://www.donga.com/news/Politics/article/all/20261123/135074179/1",
     "title": "李, 외교·안보라인 전면 쇄신…“한미동맹-한반도 평화 두루 고려”",
     "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/23/135074180.1.jpg"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12096709",
+    "title": "국정원장 강금실·행안장관 한준호… 내각 ‘친명’ 전진배치",
+    "image": "https://imgnews.pstatic.net/image/029/2026/11/23/0003060635_001_20261123191218813.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20117904",
+    "title": "신임 국정원장에 강금실…외교 임웅순 통일 홍익표",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/23/0004685254_001_20261123235911910.jpg?type=w800"
    }
   ]
  }

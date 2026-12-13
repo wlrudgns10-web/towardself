@@ -7,8 +7,24 @@
    "https://www.etoday.co.kr/news/view/2654356",
    "https://www.chosun.com/politics/politics_general/2026/11/30/3ZQCHJU5INGUBMHZZ7XHXC4ZHI/",
    "https://www.hankyung.com/article/2026112971197",
-   "https://www.hani.co.kr/arti/politics/bluehouse/1289614.html"
+   "https://www.hani.co.kr/arti/politics/bluehouse/1289614.html",
+   "https://www.dt.co.kr/article/12097863",
+   "https://www.sedaily.com/article/20120348"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12097863",
+   "서울경제": "https://www.sedaily.com/article/20120348",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01853206645650640&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611291839163097",
+   "경향신문": "https://www.khan.co.kr/article/202611292126035",
+   "국민일보": "https://www.kmib.co.kr/article/20261129501431",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261130/135111945/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/president/2026/11/30/20261130001006",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/11/30/3ZQCHJU5INGUBMHZZ7XHXC4ZHI/",
+   "중앙일보": "https://www.joongang.co.kr/article/25482992",
+   "한겨레": "https://www.hani.co.kr/arti/politics/bluehouse/1289660.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026112918090004271"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -62,6 +78,16 @@
     "url": "https://www.hani.co.kr/arti/politics/bluehouse/1289614.html",
     "title": "이 대통령 “핵심지 집값 수십억씩 떨어져”…공공매입 검토 지시",
     "image": "https://flexible.img.hani.co.kr/flexible/normal/1200/720/imgdb/child/2026/1129/53_17959420873751_3017959420086448.webp"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12097863",
+    "title": "李 “집값 놀랄정도 떨어져… 정부매입 확대”",
+    "image": "https://imgnews.pstatic.net/image/029/2026/11/29/0003061762_001_20261129185112451.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20120348",
+    "title": "李대통령 “핵심지역 수십억 떨어져도 쉬쉬…매입임대 검토”",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/29/0004687357_001_20261130000706902.jpg?type=w800"
    }
   ]
  }

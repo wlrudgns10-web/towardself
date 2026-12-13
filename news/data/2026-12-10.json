@@ -7,8 +7,23 @@
    "https://www.khan.co.kr/article/202612092117015",
    "https://www.donga.com/news/Politics/article/all/20261210/135173280/2",
    "https://www.hani.co.kr/arti/politics/assembly/1291272.html",
-   "https://www.hankookilbo.com/news/article/A2026120909040001096"
+   "https://www.hankookilbo.com/news/article/A2026120909040001096",
+   "https://www.fnnews.com/news/202612091813091150",
+   "https://www.hankyung.com/article/2026120901361"
   ],
+  "paperLinks": {
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612091813091150",
+   "한국경제": "https://www.hankyung.com/article/2026120901361",
+   "경향신문": "https://www.khan.co.kr/article/202612092117015",
+   "국민일보": "https://www.kmib.co.kr/article/20261209502243",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261210/135173280/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/congress/2026/12/10/20261210001006",
+   "세계일보": "https://www.segye.com/newsView/20261209516025",
+   "조선일보": "https://www.chosun.com/politics/assembly/2026/12/10/YRRBFLMRGRCLJJMOVP4ZEWJMJY/",
+   "중앙일보": "https://www.joongang.co.kr/article/25486239",
+   "한겨레": "https://www.hani.co.kr/arti/politics/assembly/1291272.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026120909040001096"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -56,6 +71,16 @@
     "url": "https://www.hankookilbo.com/news/article/A2026120909040001096",
     "title": "헌정사 첫 대법원장 탄핵 초읽기… 與 내부서도 후폭풍 우려",
     "image": "https://imgnews.pstatic.net/image/469/2026/12/09/0000970486_001_20261210061112931.jpg?type=w800"
+   },
+   {
+    "url": "https://www.fnnews.com/news/202612091813091150",
+    "title": "與 '曺 탄핵안' 이르면 10일 처리 [대법원장 탄핵안 발의]",
+    "image": "https://imgnews.pstatic.net/image/014/2026/12/09/0005616835_001_20261209183022267.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026120901361",
+    "title": "[포토] 41년 만의 대법원장 탄핵…국회 이르면 10일 표결",
+    "image": "https://imgnews.pstatic.net/image/015/2026/12/09/0005363863_001_20261210023711531.jpg?type=w800"
    }
   ]
  }

@@ -59,7 +59,7 @@ function storyHtml(story) {
         ${ps.some(p => paperUrl(story, p)) ? '<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>' : ''}
       </div>
       </div>
-      ${ls.length ? `<section class="side rel"><h2 class="sec">📰 관련 기사</h2><p class="relnote">제목은 아침 신문 기준이에요. 그 뒤 새 소식은 여기에 담아요.</p><div class="cards">${ls.slice(0, 4).map(u => {
+      ${ls.length ? `<section class="side rel"><h2 class="sec">📰 관련 기사</h2><p class="relnote">제목은 아침 신문 기준이에요. 그 뒤 새 소식은 여기에 담아요.</p><div class="cards">${ls.slice(0, 6).map(u => {
         const c = (story.cards || []).find(c => c.url === u) || {}; const src = host(u);
         return `<a class="card" href="${esc(u)}" target="_blank" rel="noopener nofollow">${c.image && /^https:\/\//.test(c.image) ? `<img src="${esc(c.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '<span class="noimg">📰</span>'}<span class="ct">${esc(c.title || src + ' 기사 보기')}</span><span class="cs">${esc(src)} →</span></a>`;
       }).join('')}</div></section>` : ''}

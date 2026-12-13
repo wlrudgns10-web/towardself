@@ -7,8 +7,27 @@
    "https://www.hani.co.kr/arti/politics/politics_general/1287724.html",
    "https://www.chosun.com/national/education/2026/11/17/C6GKPOVP5JGZLLNFP6VVYQYRNE/",
    "https://www.mk.co.kr/news/economy/12210643",
-   "https://biz.heraldcorp.com/article/10940148?ref=naver"
+   "https://biz.heraldcorp.com/article/10940148?ref=naver",
+   "https://www.dt.co.kr/article/12095545",
+   "https://www.sedaily.com/article/20115047"
   ],
+  "paperLinks": {
+   "디지털타임스": "https://www.dt.co.kr/article/12095545",
+   "서울경제": "https://www.sedaily.com/article/20115047",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03529286645646376&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261116000276",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202611161845514909",
+   "한국경제": "https://www.hankyung.com/article/2026111602241",
+   "경향신문": "https://www.khan.co.kr/article/202611162128015",
+   "국민일보": "https://www.kmib.co.kr/article/20261116501771",
+   "동아일보": "https://www.donga.com/news/Society/article/all/20261117/135035812/2",
+   "서울신문": "https://www.seoul.co.kr/news/society/2026/11/17/20261117001004",
+   "세계일보": "https://www.segye.com/newsView/20261116515369",
+   "조선일보": "https://www.chosun.com/national/education/2026/11/17/C6GKPOVP5JGZLLNFP6VVYQYRNE/",
+   "중앙일보": "https://www.joongang.co.kr/article/25479215",
+   "한겨레": "https://www.hani.co.kr/arti/society/schooling/1287592.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026111615380005277"
+  },
   "papers": [
    "경향신문",
    "국민일보",
@@ -63,6 +82,16 @@
     "url": "https://biz.heraldcorp.com/article/10940148?ref=naver",
     "title": "[단독] 세무사 시험 90점 이상 고득점자 1년새 2명→66명 폭증…“조직적 AI 부정행위 의심” [세상&]",
     "image": "https://wimg.heraldcorp.com/news/cms/2026/11/17/rcv.YNA.20261117.PYH2026111708470001300_P1.jpg"
+   },
+   {
+    "url": "https://www.dt.co.kr/article/12095545",
+    "title": "[기획] ‘AI 커닝’ 다 못 막지만… “수능 강행”",
+    "image": "https://imgnews.pstatic.net/image/029/2026/11/16/0003059479_001_20261116194211768.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20115047",
+    "title": "“시험장 전파 차단”…수능 이틀 남기고 늑장 대응",
+    "image": "https://imgnews.pstatic.net/image/011/2026/11/16/0004682785_001_20261117102028520.jpg?type=w800"
    }
   ]
  }
