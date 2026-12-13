@@ -59,7 +59,7 @@ function storyHtml(story) {
         ${ps.some(p => paperUrl(story, p)) ? '<p class="tilenote">↗ 표시가 있는 신문은 누르면 그 기사로 가요</p>' : ''}
       </div>
       </div>
-      ${ls.length ? `<section class="side rel"><h2 class="sec">📰 관련 기사</h2><p class="relnote">제목은 아침 신문 기준이에요. 그 뒤 새 소식은 여기에 담아요.</p><div class="cards">${ls.slice(0, 6).map(u => {
+      ${ls.length ? `<section class="side rel"><h2 class="sec">📰 관련 기사</h2><div class="cards">${ls.slice(0, 6).map(u => {
         const c = (story.cards || []).find(c => c.url === u) || {}; const src = host(u);
         return `<a class="card" href="${esc(u)}" target="_blank" rel="noopener nofollow">${c.image && /^https:\/\//.test(c.image) ? `<img src="${esc(c.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : '<span class="noimg">📰</span>'}<span class="ct">${esc(c.title || src + ' 기사 보기')}</span><span class="cs">${esc(src)} →</span></a>`;
       }).join('')}</div></section>` : ''}
@@ -118,9 +118,11 @@ ${HEAD_COMMON}
 ${HEADER}
 <nav class="datebar" aria-label="날짜 이동">
   ${prev ? `<a href="/d/${prev}" rel="prev" aria-label="이전 날">◀</a>` : '<span class="off">◀</span>'}
-  <div class="date">${f.year} ${f.long}<span class="sep">·</span><span class="no">제 ${noOf(d)}호</span></div>
+  <div class="date" id="date" role="button" tabindex="0" title="날짜 고르기">${f.year} ${f.long}<span class="sep">·</span><span class="no">제 ${noOf(d)}호</span></div>
   ${next ? `<a href="/d/${next}" rel="next" aria-label="다음 날">▶</a>` : '<span class="off">▶</span>'}
+  <input type="date" id="pick" class="pick" tabindex="-1" aria-label="날짜 고르기" min="${days[0]}" max="${days[days.length - 1]}" value="${d}">
 </nav>
+<script>(()=>{const D=${JSON.stringify(days)},p=document.getElementById('pick'),t=document.getElementById('date');const o=()=>{p.value='${d}';try{p.showPicker()}catch(e){p.focus();p.click()}};t.onclick=o;t.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();o()}};p.onchange=()=>{const v=p.value;if(!v)return;const x=D.includes(v)?v:([...D].reverse().find(y=>y<v)||D[0]);if(x!=='${d}')location.href='/d/'+x}})();</script>
 <main id="main" class="has">
 ${storyHtml(s)}
 <a class="gohome" href="/">오늘의 1면 보러 가기 →</a>
