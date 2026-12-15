@@ -1,0 +1,90 @@
+{
+ "date": "2026-12-16",
+ "story": {
+  "title": "세계 분열 생중계한 G20 정상회의",
+  "summary": "주요 20개국(G20) 정상회의가 14일(현지시간) 미국 플로리다주 마이애미의 트럼프 내셔널 도럴 리조트에서 개막했다. 미국은 이례적으로 첫 전체회의 약 3시간 20분을 생중계했고, 정상들은 관세·우크라이나 전쟁·AI 규제를 놓고 정면으로 맞섰다. 트럼프 대통령이 관세로 역사적 경제 호황을 이뤘다고 하자 시진핑 중국 국가주석은 보호주의로는 산업과 일자리를 키울 수 없다고 반박했다. 화상으로 참석한 푸틴 러시아 대통령이 우크라이나 침공이 아니라고 주장하자 유럽 정상들이 반발했다.",
+  "links": [
+   "https://www.donga.com/news/Inter/article/all/20261216/135207671/2",
+   "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/",
+   "https://www.hani.co.kr/arti/international/america/1292039.html",
+   "https://www.hankookilbo.com/news/article/A2026121513380003143",
+   "https://www.mt.co.kr/world/2026/12/16/2026121513053565005",
+   "https://www.edaily.co.kr/News/Read?newsId=03211126645678848&mediaCodeNo=257"
+  ],
+  "paperLinks": {
+   "경향신문": "https://www.khan.co.kr/article/202612152116015",
+   "동아일보": "https://www.donga.com/news/Inter/article/all/20261216/135207671/2",
+   "서울신문": "https://www.seoul.co.kr/news/international/2026/12/16/20261216001006",
+   "세계일보": "https://www.segye.com/newsView/20261215516469",
+   "조선일보": "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/",
+   "한겨레": "https://www.hani.co.kr/arti/international/america/1292039.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026121513380003143",
+   "머니투데이": "https://www.mt.co.kr/world/2026/12/16/2026121513053565005",
+   "서울경제": "https://www.sedaily.com/article/20127085",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03211126645678848&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261215000141",
+   "한국경제": "https://www.hankyung.com/article/2026121519871"
+  },
+  "papers": [
+   "경향신문",
+   "동아일보",
+   "서울신문",
+   "세계일보",
+   "조선일보",
+   "한겨레",
+   "한국일보",
+   "머니투데이",
+   "서울경제",
+   "이데일리",
+   "이투데이",
+   "전자신문",
+   "한국경제"
+  ],
+  "explain": [
+   {
+    "q": "G20 정상회의가 뭐야?",
+    "a": "미국·중국·한국처럼 경제 규모가 큰 나라들과 EU 등이 모여 세계 경제를 논의하는 회의야. 2008년 글로벌 금융위기를 계기로 정상들이 직접 만나는 회의로 격상됐어."
+   },
+   {
+    "q": "왜 이번엔 싸우는 게 다 보였어?",
+    "a": "보통은 개최국 정상 개회사 정도만 공개하고 나머지는 비공개로 하거든. 그런데 트럼프 대통령이 자기 위상을 보여주려고 첫 전체회의를 통째로 생중계해서 설전이 전 세계에 그대로 나갔어."
+   },
+   {
+    "q": "그래서 결론은 났어?",
+    "a": "15일 폐막하면서 규제를 줄여 성장을 돕고 AI 규칙은 나라마다 스스로 정한다는 ‘도럴선언’을 냈어. 다만 과잉생산 같은 무역 갈등은 계속 대화하자는 데 그쳐 뚜렷한 해법은 없었어."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.donga.com/news/Inter/article/all/20261216/135207671/2",
+    "title": "분열 민낯 생중계된 트럼프의 ‘G20 쇼’",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/16/0003770113_001_20261216043316096.jpg?type=w800"
+   },
+   {
+    "url": "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/",
+    "title": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
+    "image": "https://imgnews.pstatic.net/image/023/2026/12/16/0004015630_001_20261216005614578.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hani.co.kr/arti/international/america/1292039.html",
+    "title": "‘세계의 분열’ 고스란히 생중계…G20 정상들, 관세·우크라 전쟁 놓고 설전",
+    "image": "https://imgnews.pstatic.net/image/028/2026/12/15/0002836903_001_20261215195208664.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026121513380003143",
+    "title": "관세부터 AI까지 충돌… 다자주의 균열만 드러낸 G20",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/15/0000971586_001_20261216061500818.jpg?type=w800"
+   },
+   {
+    "url": "https://www.mt.co.kr/world/2026/12/16/2026121513053565005",
+    "title": "G20 개막식서 엇갈린 美·中 정상…관세·무역 아슬아슬한 신경전",
+    "image": "https://imgnews.pstatic.net/image/008/2026/12/15/0005455500_001_20261216041752369.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=03211126645678848&mediaCodeNo=257",
+    "title": "“G20 다시 위대하게”…한미 정상회담 가능성 속 트럼프 추켜세운 李",
+    "image": "https://imgnews.pstatic.net/image/018/2026/12/15/0006425675_001_20261215185812206.jpg?type=w800"
+   }
+  ]
+ }
+}
