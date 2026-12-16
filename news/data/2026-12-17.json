@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-17",
+ "story": {
+  "title": "한미 정상, 마러라고 회담… 핵잠·전작권 논의",
+  "summary": "이재명 대통령이 18일(현지시간) 미국 플로리다주 팜비치에 있는 트럼프 대통령의 마러라고 리조트에서 한미 정상회담을 한다. 한국시간으로는 19일 오전 6시이며, 이 대통령 취임 후 네 번째 한미 정상회담이다. 트럼프 2기 들어 ‘겨울 백악관’ 마러라고에 초청받아 회담하는 아시아 정상은 처음이다. 핵추진잠수함 건조와 우라늄 농축·재처리 권한, 전시작전통제권 전환 등 안보 현안이 핵심 의제로 꼽힌다. 조선 협력과 대미 투자 이행, 관세 문제도 논의될 전망이다.",
+  "links": [
+   "https://www.donga.com/news/Politics/article/all/20261217/135214770/2",
+   "https://www.chosun.com/politics/politics_general/2026/12/18/MBICLPQZ4NAPXNGSVEYB3R7UZM/",
+   "https://www.hani.co.kr/arti/politics/bluehouse/1292362.html",
+   "https://www.hankookilbo.com/news/article/A2026121612130004989",
+   "https://www.sedaily.com/article/20127596",
+   "https://www.edaily.co.kr/News/Read?newsId=04014726645679176&mediaCodeNo=257"
+  ],
+  "paperLinks": {
+   "경향신문": "https://www.khan.co.kr/article/202612162123005",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261217/135214770/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/diplomacy/2026/12/17/20261217001005",
+   "세계일보": "https://www.segye.com/newsView/20261216516546",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/12/18/MBICLPQZ4NAPXNGSVEYB3R7UZM/",
+   "중앙일보": "https://www.joongang.co.kr/article/25488297",
+   "한겨레": "https://www.hani.co.kr/arti/politics/bluehouse/1292362.html",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026121612130004989",
+   "서울경제": "https://www.sedaily.com/article/20127596",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04014726645679176&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261216000285",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612161831184264"
+  },
+  "papers": [
+   "경향신문",
+   "동아일보",
+   "서울신문",
+   "세계일보",
+   "조선일보",
+   "중앙일보",
+   "한겨레",
+   "한국일보",
+   "서울경제",
+   "이데일리",
+   "전자신문",
+   "파이낸셜뉴스"
+  ],
+  "explain": [
+   {
+    "q": "마러라고가 어디야?",
+    "a": "트럼프 대통령이 플로리다주 팜비치에 가진 개인 별장 겸 리조트야. 겨울마다 여기 머물며 손님을 맞아서 ‘겨울 백악관’이라고 불리고, 트럼프 2기 들어 여기 초청된 아시아 정상은 이 대통령이 처음이야."
+   },
+   {
+    "q": "G20 때 만나면 되지, 왜 따로 만나?",
+    "a": "원래 G20 기간에 회담하려 했는데 트럼프 대통령과 일정이 안 맞았거든. 그래서 미국이 G20이 끝난 뒤 따로 초청했고, 이 대통령은 페루에 들렀다가 다시 미국으로 가면서 귀국도 미뤘어."
+   },
+   {
+    "q": "회담에서 뭐가 정해지는 거야?",
+    "a": "핵추진잠수함 건조, 우라늄 농축·재처리 권한, 전작권(전쟁 때 군 지휘권) 전환, 조선 협력과 대미 투자가 주로 다뤄질 거야. 다만 청와대는 합의 문서를 낼 계획은 없고, 멈춰 있던 실무 협상을 내년 초 다시 시작하는 게 목표라고 했어."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.donga.com/news/Politics/article/all/20261217/135214770/2",
+    "title": "‘겨울 백악관’ 초청장… 한미, 마러라고 회담",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/17/0003770426_001_20261217043550196.jpg?type=w800"
+   },
+   {
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/18/MBICLPQZ4NAPXNGSVEYB3R7UZM/",
+    "title": "한미 정상, 18일 회담… 원잠·핵연료 농축 등 논의",
+    "image": "https://imgnews.pstatic.net/image/023/2026/12/17/0004015860_001_20261217065908502.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292362.html",
+    "title": "이 대통령·트럼프, 19일 마러라고서 정상회담…‘안보’ 핵심 의제로",
+    "image": "https://imgnews.pstatic.net/image/028/2026/12/16/0002837229_001_20261217023508524.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026121612130004989",
+    "title": "이 대통령, 트럼프 별장서 18일 정상회담… 핵잠·농축·재처리 돌파구 찾을까",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/16/0000971819_001_20261217061238078.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20127596",
+    "title": "李, 페루 찍고 다시 美로…19일 트럼프와 정상회담",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/16/0004693579_001_20261216233246040.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04014726645679176&mediaCodeNo=257",
+    "title": "트럼프의 ‘겨울 백악관’ 초대장... 李, 핵잠 얻고 청구서는 막아야",
+    "image": "https://imgnews.pstatic.net/image/018/2026/12/16/0006426471_001_20261216193807681.jpg?type=w800"
+   }
+  ]
+ }
+}
