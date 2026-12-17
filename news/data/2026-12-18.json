@@ -1,0 +1,89 @@
+{
+ "date": "2026-12-18",
+ "story": {
+  "title": "삼성전자, 美 반도체 투자 181조로 확대… 공장 3곳 추가",
+  "summary": "삼성전자가 미국 텍사스주 반도체 투자를 기존 370억 달러(약 50조 원)에서 최대 1330억 달러(약 180조 원)로 늘린다고 16일(현지시간) 밝혔다. 이 중 750억 달러로 테일러에 공장 3곳을 더 지어 테일러 공장은 5곳이 된다. 새 공장은 2나노 이하 공정으로 고대역폭메모리(HBM) 핵심 부품인 베이스다이 등을 만든다. 18일 한미 정상회담을 앞두고 트럼프 행정부의 투자 압박에 화답한 것으로 풀이된다. 대만 TSMC도 텍사스에 2나노 공장을 짓기로 했다.",
+  "links": [
+   "https://www.donga.com/news/Economy/article/all/20261218/135222613/2",
+   "https://www.chosun.com/economy/tech_it/2026/12/18/3AF6P6VZSFEZ5JTKKKUBB6PIMA/",
+   "https://www.hankookilbo.com/news/article/A2026121710000000195",
+   "https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218001006",
+   "https://www.sedaily.com/article/20128165",
+   "https://www.edaily.co.kr/News/Read?newsId=04234486645679504&mediaCodeNo=257"
+  ],
+  "paperLinks": {
+   "동아일보": "https://www.donga.com/news/Economy/article/all/20261218/135222613/2",
+   "서울신문": "https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218001006",
+   "세계일보": "https://www.segye.com/newsView/20261217516558",
+   "조선일보": "https://www.chosun.com/economy/tech_it/2026/12/18/3AF6P6VZSFEZ5JTKKKUBB6PIMA/",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026121710000000195",
+   "디지털타임스": "https://www.dt.co.kr/article/12101281",
+   "머니투데이": "https://www.mt.co.kr/industry/2026/12/18/2026121704402552903",
+   "서울경제": "https://www.sedaily.com/article/20128165",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04234486645679504&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261217000019",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612171835045214",
+   "한국경제": "https://www.hankyung.com/article/2026121772721"
+  },
+  "papers": [
+   "동아일보",
+   "서울신문",
+   "세계일보",
+   "조선일보",
+   "한국일보",
+   "디지털타임스",
+   "머니투데이",
+   "서울경제",
+   "이데일리",
+   "전자신문",
+   "파이낸셜뉴스",
+   "한국경제"
+  ],
+  "explain": [
+   {
+    "q": "베이스다이가 뭐야?",
+    "a": "HBM은 D램 여러 장을 위로 쌓은 AI용 고성능 메모리인데, 그 맨 아래에서 데이터 출입을 조절하는 두뇌 칩이 베이스다이야. 고객사가 원하는 기능을 여기에 넣는 맞춤형 HBM이 커지면서 더 중요해졌어."
+   },
+   {
+    "q": "왜 하필 지금 미국에 이렇게 많이 투자해?",
+    "a": "트럼프 행정부가 관세를 무기로 한국 반도체 기업에 미국 투자를 계속 압박해 왔거든. 18일 한미 정상회담을 앞두고 그 요구에 답하면서, 엔비디아 같은 큰 고객이 몰린 미국에서 AI 칩 주도권도 잡으려는 거야."
+   },
+   {
+    "q": "그럼 한국 공장은 줄어드는 거야?",
+    "a": "기사에 따르면 D램 같은 메모리는 계속 국내에서 만들고, 미국에선 로직 칩과 패키징을 맡는 식으로 나눌 계획이야. 테일러 1공장은 내년 본격 양산, 2공장은 2030년 가동이 목표야."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.donga.com/news/Economy/article/all/20261218/135222613/2",
+    "title": "삼성, 美투자 3.6배로 늘려 통상압박 돌파… 텍사스 팹 3곳 신설",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/18/0003770686_001_20261218043230124.jpg?type=w800"
+   },
+   {
+    "url": "https://www.chosun.com/economy/tech_it/2026/12/18/3AF6P6VZSFEZ5JTKKKUBB6PIMA/",
+    "title": "삼성, 美 반도체 투자 180조원으로 확대",
+    "image": "https://imgnews.pstatic.net/image/023/2026/12/18/0004016116_001_20261218004616146.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026121710000000195",
+    "title": "삼성 美 반도체 투자 확대, TSMC도 추가... 트럼프 요구 먹혔다",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/17/0000971963_001_20261218061306336.jpg?type=w800"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/economy/industry/2026/12/18/20261218001006",
+    "title": "李·트럼프 회담 앞두고… 삼성, 美에 181조원 푼다",
+    "image": "https://imgnews.pstatic.net/image/081/2026/12/18/0003710006_001_20261218050314575.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20128165",
+    "title": "美에 HBM 거점...삼성, 181조 투자한다",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/17/0004694057_001_20261217234307871.jpg?type=w800"
+   },
+   {
+    "url": "https://www.edaily.co.kr/News/Read?newsId=04234486645679504&mediaCodeNo=257",
+    "title": "삼성전자, 美에 180조 통큰 투자…AI칩 승부수",
+    "image": "https://imgnews.pstatic.net/image/018/2026/12/17/0006427216_001_20261217190410105.jpg?type=w800"
+   }
+  ]
+ }
+}
