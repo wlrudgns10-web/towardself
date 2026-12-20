@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-21",
+ "story": {
+  "title": "핵잠·전작권 확답 없이… 더 비싸진 ‘트럼프 청구서’",
+  "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일(현지시간) 플로리다주 마러라고 리조트에서 약 2시간 정상회담을 했다. 이 대통령은 핵추진잠수함과 원자력 등 안보 현안의 실질적 진전을 요청했고, 양측은 내년 초 대표단이 오가며 후속 협의를 하기로 했다. 트럼프 대통령은 대한국 무역적자 900억 달러를 거론하며 해결책이 없으면 주한미군이 철수해야 할 것이라고 압박했다. 이 대통령은 국방비를 GDP 대비 3.5%로 늘리고 있다며 스스로 방어하겠다고 밝혔다. 별도의 합의문이나 공동발표는 없었다.",
+  "links": [
+   "https://www.donga.com/news/Politics/article/all/20261221/135235326/2",
+   "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
+   "https://www.joongang.co.kr/article/25489276",
+   "https://www.hankookilbo.com/news/article/A2026121917310001178",
+   "https://www.sedaily.com/article/20128921",
+   "https://www.hankyung.com/article/2026122012871"
+  ],
+  "paperLinks": {
+   "경향신문": "https://www.khan.co.kr/article/202612202224035",
+   "국민일보": "https://www.kmib.co.kr/article/20261220501242",
+   "동아일보": "https://www.donga.com/news/Politics/article/all/20261221/135235326/2",
+   "서울신문": "https://www.seoul.co.kr/news/politics/2026/12/21/20261221001006",
+   "세계일보": "https://www.segye.com/newsView/20261220508423",
+   "조선일보": "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
+   "중앙일보": "https://www.joongang.co.kr/article/25489276",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026121917310001178",
+   "디지털타임스": "https://www.dt.co.kr/article/12101532",
+   "머니투데이": "https://www.mt.co.kr/politics/2026/12/21/2026122014045965724",
+   "서울경제": "https://www.sedaily.com/article/20128921",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01148006645680816&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261220000066",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612201817047138",
+   "한국경제": "https://www.hankyung.com/article/2026122012871"
+  },
+  "papers": [
+   "경향신문",
+   "국민일보",
+   "동아일보",
+   "서울신문",
+   "세계일보",
+   "조선일보",
+   "중앙일보",
+   "한국일보",
+   "디지털타임스",
+   "머니투데이",
+   "서울경제",
+   "이데일리",
+   "전자신문",
+   "파이낸셜뉴스",
+   "한국경제"
+  ],
+  "explain": [
+   {
+    "q": "핵잠이랑 전작권이 대체 뭐야?",
+    "a": "핵잠은 핵연료로 움직이는 잠수함이라 물 위로 자주 올라올 필요 없이 오래 숨어 다닐 수 있어. 전작권은 전쟁이 났을 때 우리 군을 지휘하는 권한인데, 지금은 한미연합사령관인 미군 장성이 갖고 있거든."
+   },
+   {
+    "q": "왜 트럼프가 또 청구서를 내민 거야?",
+    "a": "트럼프는 나라끼리 주고받는 돈 계산을 제일 중요하게 보는데, 반도체 수출이 잘되면서 미국의 한국 상대 무역적자가 1년여 새 617억에서 909억 달러로 불었어. 그래서 주한미군 비용까지 엮어 한국에 더 내라고 한 거야."
+   },
+   {
+    "q": "그래서 앞으로 어떻게 돼?",
+    "a": "합의문 없이 끝나서 정해진 건 없어. 다만 내년 초부터 대표단이 오가며 핵잠·원자력 협의를 이어가기로 했고, 정부는 삼성·SK 미국 투자와 미국산 에너지 구매 확대를 해법으로 내놨어."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.donga.com/news/Politics/article/all/20261221/135235326/2",
+    "title": "또 트럼프 청구서 “무역적자 지속땐 주한미군 떠나야 할 것”",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/21/0003771198_001_20261221043411564.jpg?type=w800"
+   },
+   {
+    "url": "https://www.chosun.com/politics/politics_general/2026/12/21/TXW5FTOCWRFMXPUCLZNHBOXGYE/",
+    "title": "선물 주고 청구서 받은 ‘마러라고 회담’",
+    "image": "https://imgnews.pstatic.net/image/023/2026/12/21/0004016549_001_20261221062809990.jpg?type=w800"
+   },
+   {
+    "url": "https://www.joongang.co.kr/article/25489276",
+    "title": "핵잠 묻자 트럼프 “한국인 사랑해”…청구서만 더 비싸졌다 [view]",
+    "image": "https://imgnews.pstatic.net/image/025/2026/12/21/0003573969_001_20261221052725763.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026121917310001178",
+    "title": "황금빛 환대 뒤 날아든 청구서… 무역적자·방위비 이중 압박한 트럼프",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/20/0000972547_001_20261221061117413.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20128921",
+    "title": "70년 동맹에…또 가혹한 청구서",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/20/0004694748_001_20261220233642055.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026122012871",
+    "title": "안보 물꼬 텄지만…통상 '새 청구서'",
+    "image": "https://imgnews.pstatic.net/image/015/2026/12/20/0005367758_001_20261221001711210.jpg?type=w800"
+   }
+  ]
+ }
+}
