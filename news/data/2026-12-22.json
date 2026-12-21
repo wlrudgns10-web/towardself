@@ -21,7 +21,10 @@
    "중앙일보": "https://www.joongang.co.kr/article/25489617",
    "한겨레": "https://www.hani.co.kr/arti/society/society_general/1293045.html",
    "한국일보": "https://www.hankookilbo.com/news/article/A2026122117360003149",
-   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01610486645681144&mediaCodeNo=257"
+   "디지털타임스": "https://www.dt.co.kr/article/12101772",
+   "서울경제": "https://www.sedaily.com/article/20129288",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01610486645681144&mediaCodeNo=257",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612211824176812"
   },
   "papers": [
    "경향신문",
@@ -33,7 +36,10 @@
    "중앙일보",
    "한겨레",
    "한국일보",
-   "이데일리"
+   "디지털타임스",
+   "서울경제",
+   "이데일리",
+   "파이낸셜뉴스"
   ],
   "explain": [
    {
