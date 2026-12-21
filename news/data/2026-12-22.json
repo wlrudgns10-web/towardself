@@ -24,6 +24,7 @@
    "디지털타임스": "https://www.dt.co.kr/article/12101772",
    "서울경제": "https://www.sedaily.com/article/20129288",
    "이데일리": "https://www.edaily.co.kr/News/Read?newsId=01610486645681144&mediaCodeNo=257",
+   "이투데이": "https://www.etoday.co.kr/news/view/2663547",
    "파이낸셜뉴스": "https://www.fnnews.com/news/202612211824176812"
   },
   "papers": [
@@ -39,6 +40,7 @@
    "디지털타임스",
    "서울경제",
    "이데일리",
+   "이투데이",
    "파이낸셜뉴스"
   ],
   "explain": [
