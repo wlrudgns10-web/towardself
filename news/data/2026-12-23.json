@@ -18,6 +18,7 @@
    "서울신문": "https://www.seoul.co.kr/news/economy/2026/12/23/20261223001001",
    "세계일보": "https://www.segye.com/newsView/20261222516463",
    "조선일보": "https://www.chosun.com/economy/economy_general/2026/12/23/UPZ46MOK25H5FLOJSXF3I24U7I/",
+   "중앙일보": "https://www.joongang.co.kr/article/25489995",
    "한겨레": "https://www.hani.co.kr/arti/economy/economy_general/1293087.html",
    "한국일보": "https://www.hankookilbo.com/news/article/A2026122116050002163",
    "디지털타임스": "https://www.dt.co.kr/article/12101951",
@@ -25,6 +26,7 @@
    "서울경제": "https://www.sedaily.com/article/20129607",
    "아주경제": "https://www.ajunews.com/view/20261222132744140",
    "이데일리": "https://www.edaily.co.kr/News/Read?newsId=05248006645681144&mediaCodeNo=257",
+   "이투데이": "https://www.etoday.co.kr/news/view/2663736",
    "전자신문": "https://www.etnews.com/20261222000129",
    "파이낸셜뉴스": "https://www.fnnews.com/news/202612221820577113",
    "한국경제": "https://www.hankyung.com/article/2026122262151"
@@ -36,6 +38,7 @@
    "서울신문",
    "세계일보",
    "조선일보",
+   "중앙일보",
    "한겨레",
    "한국일보",
    "디지털타임스",
@@ -43,6 +46,7 @@
    "서울경제",
    "아주경제",
    "이데일리",
+   "이투데이",
    "전자신문",
    "파이낸셜뉴스",
    "한국경제"
