@@ -26,6 +26,7 @@
    "서울경제": "https://www.sedaily.com/article/20130417",
    "아주경제": "https://www.ajunews.com/view/20261223094014460",
    "이데일리": "https://www.edaily.co.kr/News/Read?newsId=04621526645681472&mediaCodeNo=257",
+   "이투데이": "https://www.etoday.co.kr/news/view/2664434",
    "전자신문": "https://www.etnews.com/20261223000279",
    "파이낸셜뉴스": "https://www.fnnews.com/news/202612231822240126",
    "한국경제": "https://www.hankyung.com/article/2026122388691"
@@ -45,6 +46,7 @@
    "서울경제",
    "아주경제",
    "이데일리",
+   "이투데이",
    "전자신문",
    "파이낸셜뉴스",
    "한국경제"
