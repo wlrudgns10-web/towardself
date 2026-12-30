@@ -1,0 +1,91 @@
+{
+ "date": "2026-12-31",
+ "story": {
+  "title": "네이버·두나무 ‘20조 빅딜’ 무산… 공정위 불허",
+  "summary": "공정거래위원회가 네이버파이낸셜과 두나무의 기업결합을 불허했다고 30일 밝혔다. 지난해 11월 두 회사가 결합을 신고한 지 1년 1개월 만이다. 공정위는 간편결제 1위와 가상자산 거래소 1위가 합치면 경쟁사가 밀려날 우려가 크다고 판단했다. 아직 열리지 않은 원화 스테이블코인 시장을 선점할 가능성도 이유로 들었다. 서로 다른 시장에 있는 기업 간 결합이 금지된 것은 이번이 처음이다. 두 회사는 글로벌 시장에 도전할 기회가 제한됐다며 유감을 표했다.",
+  "links": [
+   "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+   "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231001003",
+   "https://www.segye.com/newsView/20261230515575",
+   "https://www.sedaily.com/article/20132793",
+   "https://www.hankookilbo.com/news/article/A2026123013450003387",
+   "https://www.hankyung.com/article/2026123019311"
+  ],
+  "paperLinks": {
+   "국민일보": "https://www.kmib.co.kr/article/20261230501913",
+   "동아일보": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+   "서울신문": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231001003",
+   "세계일보": "https://www.segye.com/newsView/20261230515575",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026123013450003387",
+   "디지털타임스": "https://www.dt.co.kr/article/12103259",
+   "머니투데이": "https://www.mt.co.kr/economy/2026/12/31/2026123008355254631",
+   "서울경제": "https://www.sedaily.com/article/20132793",
+   "아주경제": "https://www.ajunews.com/view/20261230114646784",
+   "이데일리": "https://www.edaily.co.kr/News/Read?newsId=03388246645683768&mediaCodeNo=257",
+   "전자신문": "https://www.etnews.com/20261230000218",
+   "파이낸셜뉴스": "https://www.fnnews.com/news/202612301825407987",
+   "한국경제": "https://www.hankyung.com/article/2026123019311"
+  },
+  "papers": [
+   "국민일보",
+   "동아일보",
+   "서울신문",
+   "세계일보",
+   "한국일보",
+   "디지털타임스",
+   "머니투데이",
+   "서울경제",
+   "아주경제",
+   "이데일리",
+   "전자신문",
+   "파이낸셜뉴스",
+   "한국경제"
+  ],
+  "explain": [
+   {
+    "q": "두나무가 뭐 하는 회사야?",
+    "a": "비트코인 같은 가상자산을 사고파는 거래소 ‘업비트’를 운영하는 회사야. 네이버페이를 하는 네이버파이낸셜이 두나무 주식을 전부 넘겨받아 자회사로 만들려고 했어."
+   },
+   {
+    "q": "하는 일이 다른데 왜 못 합치게 한 거야?",
+    "a": "각자 시장에서 1위라 이용자와 데이터가 한곳에 쏠릴 수 있다고 본 거야. 원화 가치에 맞춘 코인인 ‘원화 스테이블코인’까지 만들고 유통하고 결제하면 다른 회사가 끼어들기 어렵다는 거지."
+   },
+   {
+    "q": "그럼 이대로 완전히 끝난 거야?",
+    "a": "결정문을 받고 30일 안에 이의신청을 하거나 법원에 소송을 낼 수 있어. 다만 소송은 오래 걸리고 이겨도 바로 합칠 수 있는 건 아니라서, 합치지 않고 손만 잡는 방법도 거론돼."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.donga.com/news/Economy/article/all/20261231/135294794/2",
+    "title": "공정위, 네이버-두나무 기업결합 불허",
+    "image": "https://imgnews.pstatic.net/image/020/2026/12/31/0003773706_001_20261231043542035.jpg?type=w800"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/economy/finance/2026/12/31/20261231001003",
+    "title": "네이버·두나무 합병 날아갔다",
+    "image": "https://imgnews.pstatic.net/image/081/2026/12/31/0003713649_001_20261231050221704.jpg?type=w800"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261230515575",
+    "title": "1년 끈 네이버·두나무 합병 끝내 무산",
+    "image": "https://imgnews.pstatic.net/image/022/2026/12/31/20261230516551_20261231060213480.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20132793",
+    "title": "20조 핀테크 혁신, 공정위가 막았다",
+    "image": "https://imgnews.pstatic.net/image/011/2026/12/30/0004698135_001_20261230233705606.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026123013450003387",
+    "title": "네이버·두나무 결합 끝내 무산…\"독과점 막으려다 국내 시장 내줄라\"",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/30/0000974520_001_20261231061134461.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankyung.com/article/2026123019311",
+    "title": "혁신 싹부터 자른 공정위…20조 빅딜 무산",
+    "image": "https://imgnews.pstatic.net/image/015/2026/12/30/0005371575_001_20261231025113696.jpg?type=w800"
+   }
+  ]
+ }
+}
