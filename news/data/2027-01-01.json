@@ -1,0 +1,69 @@
+{
+ "date": "2027-01-01",
+ "story": {
+  "title": "대학생들 “탄핵 철회 안 하면 1월 8일 2차 총궐기”",
+  "summary": "전국 대학 총학생회 연합체인 공동행동이 조희대 대법원장 탄핵소추를 철회하지 않으면 1월 8일 서울 여의도에서 2차 총궐기 대회를 열겠다고 31일 밝혔다. 5일까지 더불어민주당의 입장 변화가 없으면 개최를 확정한다. 이재명 대통령과 조정식 국회의장에게도 사법권 독립에 대한 입장을 밝히라고 요구했다. 학생총회에서 탄핵소추 규탄 결의안을 가결한 대학은 80곳을 넘었고, 찬성한 학생은 10만 명을 웃돌았다. 앞서 박성준 민주당 의원은 탄핵소추가 당론이라 재론의 여지가 없다고 말했다.",
+  "links": [
+   "https://www.chosun.com/national/regional/2027/01/01/47ZCHMFEMRAITOSJSZGBRH2QLA/",
+   "https://www.seoul.co.kr/news/society/2027/01/01/20270101001006",
+   "https://www.segye.com/newsView/20261231510641",
+   "https://www.hankookilbo.com/news/article/A2026123116210005945",
+   "https://www.sedaily.com/article/20133226"
+  ],
+  "paperLinks": {
+   "서울신문": "https://www.seoul.co.kr/news/society/2027/01/01/20270101001006",
+   "세계일보": "https://www.segye.com/newsView/20261231510641",
+   "조선일보": "https://www.chosun.com/national/regional/2027/01/01/47ZCHMFEMRAITOSJSZGBRH2QLA/",
+   "한국일보": "https://www.hankookilbo.com/news/article/A2026123116210005945",
+   "서울경제": "https://www.sedaily.com/article/20133226"
+  },
+  "papers": [
+   "서울신문",
+   "세계일보",
+   "조선일보",
+   "한국일보",
+   "서울경제"
+  ],
+  "explain": [
+   {
+    "q": "학생총회가 정확히 뭐야?",
+    "a": "그 대학 학생들이 직접 모여 중요한 일을 정하는 가장 높은 회의야. 정해진 인원이 모여야 열 수 있어서, 경상국립대는 4600명 넘게 모일 때까지 10시간 가까이 기다렸어."
+   },
+   {
+    "q": "12월에 했는데 왜 또 모이겠다는 거야?",
+    "a": "12월 23일 첫 총궐기 뒤에도 민주당이 탄핵소추를 거둬들일 기미가 없다고 본 거야. 총학생회들이 사흘간 학생들 의견을 물었더니 2차 총궐기를 하자는 답이 가장 많았대."
+   },
+   {
+    "q": "그럼 앞으로 어떻게 돼?",
+    "a": "1월 5일까지 민주당 태도가 그대로면 8일 오후 5시 여의도에서 모일 계획이야. 이와 별개로 대법원장을 파면할지는 헌법재판소가 재판으로 정해."
+   }
+  ],
+  "cards": [
+   {
+    "url": "https://www.chosun.com/national/regional/2027/01/01/47ZCHMFEMRAITOSJSZGBRH2QLA/",
+    "title": "대학생들 “탄핵 철회 안하면 8일 2차 총궐기”",
+    "image": "https://imgnews.pstatic.net/image/023/2027/01/01/0004018704_001_20270101005414597.jpg?type=w800"
+   },
+   {
+    "url": "https://www.seoul.co.kr/news/society/2027/01/01/20270101001006",
+    "title": "‘탄핵 규탄’ 대학가 “여권, 철회 안 하면 1월 8일 2차 총궐기”",
+    "image": "https://imgnews.pstatic.net/image/081/2027/01/01/0003713980_001_20270101050342772.jpg?type=w800"
+   },
+   {
+    "url": "https://www.segye.com/newsView/20261231510641",
+    "title": "대학가 끝없는 ‘탄핵규탄’… 찬성 10만명 넘어",
+    "image": "https://imgnews.pstatic.net/image/022/2026/12/31/20261231511617_20270101063910732.jpg?type=w800"
+   },
+   {
+    "url": "https://www.hankookilbo.com/news/article/A2026123116210005945",
+    "title": "\"민주당 안 변하면 1월 8일 2차 총궐기\"... 전국 대학 총학 \"탄핵안 즉각 철회하라\"",
+    "image": "https://imgnews.pstatic.net/image/469/2026/12/31/0000974842_001_20270101061237394.jpg?type=w800"
+   },
+   {
+    "url": "https://www.sedaily.com/article/20133226",
+    "title": "총학 공동행동 “曺 탄핵 철회 안하면 1월 8일 2차 총궐기”",
+    "image": ""
+   }
+  ]
+ }
+}
